@@ -1209,7 +1209,7 @@ export default function HomePage() {
               </div>
             </div>
           </section>
-          <section className="section-marquee">
+          {/* <section className="section-marquee">
             <div className="line" />
             <div
               className="marquee-inner"
@@ -1230,8 +1230,8 @@ export default function HomePage() {
               <div className="marquee-heading">Feedback</div>
               <div className="marquee-heading outline">Feedback</div>
             </div>
-          </section>
-          <section className="section-home-testimonials">
+          </section> */}
+          {/* <section className="section-home-testimonials">
             <div className="line" />
             <div className="home-testimonials-grid">
               <div
@@ -1906,7 +1906,7 @@ export default function HomePage() {
                 </div>
               </div>
             </div>
-          </section>
+          </section> */}
         </main>
         <div className="footer">
           <div className="line" />
