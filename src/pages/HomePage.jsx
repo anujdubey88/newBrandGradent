@@ -1,6 +1,5 @@
 import React from 'react'
 import '../App.css'
-import logo from '../assets/logo/logo.png'
 
 export default function HomePage() {
   return (
@@ -169,7 +168,7 @@ export default function HomePage() {
                   className="w-inline-block w--current"
                 >
                   <img
-                    src={logo}
+                    src="./Skøld - Webflow Ecommerce Website Template_files/6576d38ff6d7ce6fc8c0c996_9.svg"
                     loading="eager"
                     width={100}
                     height="Auto"
@@ -186,7 +185,7 @@ export default function HomePage() {
             >
               <nav className="navbar-menu">
                 <a
-                  href="/projects"
+                  href="http://localhost:3000/projects"
                   className="navbar-menu-item-link w-inline-block"
                 >
                   <div className="navbar-menu-item-inner">
@@ -198,7 +197,7 @@ export default function HomePage() {
                   </div>
                 </a>
                 <a
-                  href="/services"
+                  href="http://localhost:3000/services"
                   className="navbar-menu-item-link w-inline-block"
                 >
                   <div className="navbar-menu-item-inner">
@@ -210,7 +209,7 @@ export default function HomePage() {
                   </div>
                 </a>
                 <a
-                  href="/about"
+                  href="http://localhost:3000/about"
                   className="navbar-menu-item-link w-inline-block"
                 >
                   <div className="navbar-menu-item-inner">
@@ -222,7 +221,7 @@ export default function HomePage() {
                   </div>
                 </a>
                 <a
-                  href="/shop"
+                  href="http://localhost:3000/shop"
                   className="navbar-menu-item-link w-inline-block"
                 >
                   <div className="navbar-menu-item-inner">
