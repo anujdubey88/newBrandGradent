@@ -105,7 +105,7 @@ export default function Projects() {
         <main className="main-wrapper">
           <section className="section-projects-hero">
             <div className="margin-bottom margin-small">
-              <h1 className="heading-large">Projects</h1>
+              <h1 className="heading-large">Portfolio</h1>
             </div>
           </section>
           <section className="section-projects-categories">
@@ -411,7 +411,7 @@ export default function Projects() {
               </div>
               <div className="text-meta">
                 <a href="https://www.realestate.com.au/sold/property-apartment-sa-tonsley-139798203">
-                  32 Henry Street, Tonsley, SA 5042 (Australia)
+                Prajna Puram, KCG Campus, opp. PRL, Navrangpura, Ahmedabad, Gujarat – 380015
                 </a>
               </div>
             </div>
@@ -471,7 +471,7 @@ export default function Projects() {
           <div className="footer-bottom">
             <div className="footer-bottom-left">
               <div className="text-meta">
-                © 2024 Thedesignify. All rights reserved
+                © 2024 BrandGradient. All rights reserved
               </div>
             </div>
             <div className="line show-tablet" />

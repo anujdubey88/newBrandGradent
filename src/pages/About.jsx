@@ -1,4 +1,9 @@
 import React from 'react'
+import Rahul from '../assets/team/rahul.webp'
+import Astha from '../assets/team/Astha.webp'
+import Jeremy from '../assets/team/jeremy.webp'
+import Ankit from '../assets/team/Ankit.webp'
+
 
 export default function About() {
   return (
@@ -109,11 +114,7 @@ export default function About() {
                 </div>
                 <div className="max-width-large">
                   <div className="text-size-large">
-                    TheDesignify is a boutique creative studio, based in
-                    Adelaide, Australia. We specialise in crafting unique logos,
-                    brand identities, packaging &amp; motion design. Our goal is
-                    to create meaningful and timeless design for our clients and
-                    their audience.
+                  Our creative team specializes in transforming visions into reality, with a focus on driving traffic, engagement, and conversions for both industry-leading brands and startups.
                   </div>
                 </div>
               </div>
@@ -144,7 +145,7 @@ export default function About() {
         <div className="about-experience-grid">
           <div className="about-experience-grid-left">
             <div className="margin-bottom margin-huge">
-              <h1 className="heading-large">We believe in -&gt;</h1>
+              <h1 className="heading-large">We believe in</h1>
             </div>
             <img
               src="./About Me_files/6567e8442f8754395539c6fd_icon-01.svg"
@@ -264,7 +265,7 @@ export default function About() {
               <div className="padding-large">
                 <div className="social-item-inner">
                   <img
-                    src="./About Me_files/6583c27d7054be6957c8d39b_Profile Photo Neha.png"
+                    src={Rahul}
                     loading="lazy"
                     width={200}
                     height={200}
@@ -274,10 +275,10 @@ export default function About() {
                   <div>
                     <div className="margin-bottom margin-xsmall">
                       <h3 className="heading-h4 text-uppercase">
-                        NEHA&nbsp;G.
+                      Rahul Vats
                       </h3>
                       <div className="text-size-small text-color-muted">
-                        Graphic Designer
+                      Co-Founder | Entrepreneur
                       </div>
                     </div>
                   </div>
@@ -314,7 +315,7 @@ export default function About() {
               <div className="padding-large">
                 <div className="social-item-inner">
                   <img
-                    src="./About Me_files/6583c27d514ee2b3190e76cb_Profile Photo Vick.png"
+                    src={Astha}
                     loading="lazy"
                     width={200}
                     height={200}
@@ -323,9 +324,9 @@ export default function About() {
                   />
                   <div>
                     <div className="margin-bottom margin-xsmall">
-                      <h3 className="heading-h4 text-uppercase">VICK B.</h3>
+                      <h3 className="heading-h4 text-uppercase">Astha Agrawal</h3>
                       <div className="text-size-small text-color-muted">
-                        Graphic Designer
+                      Co-Founder | Software Developer
                       </div>
                     </div>
                   </div>
@@ -367,7 +368,7 @@ export default function About() {
               <div className="padding-large">
                 <div className="social-item-inner">
                   <img
-                    src="./About Me_files/6583c27e41a163a020ddf43a_Profile Photo Shix.png"
+                    src={Jeremy}
                     loading="lazy"
                     width={200}
                     height={200}
@@ -377,9 +378,9 @@ export default function About() {
                   />
                   <div>
                     <div className="margin-bottom margin-xsmall">
-                      <h3 className="heading-h4 text-uppercase">SHIXS B.</h3>
+                      <h3 className="heading-h4 text-uppercase">Mritunjoy Jeremy</h3>
                       <div className="text-size-small text-color-muted">
-                        Marketing analyst
+                      Co-Founder | Software Developer
                       </div>
                     </div>
                   </div>
@@ -416,7 +417,7 @@ export default function About() {
               <div className="padding-large">
                 <div className="social-item-inner">
                   <img
-                    src="./About Me_files/6583cd350803526b41838d17_Profile Photo GLENN SMITH copy.png"
+                    src={Ankit}
                     loading="lazy"
                     width={200}
                     height={200}
@@ -425,9 +426,9 @@ export default function About() {
                   />
                   <div>
                     <div className="margin-bottom margin-xsmall">
-                      <h3 className="heading-h4 text-uppercase">GLENN S.</h3>
+                      <h3 className="heading-h4 text-uppercase">Ankit Raj</h3>
                       <div className="text-size-small text-color-muted">
-                        Motion Designer
+                      Co-Founder | Visual Artist
                       </div>
                     </div>
                   </div>
@@ -474,7 +475,7 @@ export default function About() {
           </div>
           <div className="text-meta">
             <a href="https://www.realestate.com.au/sold/property-apartment-sa-tonsley-139798203">
-              32 Henry Street, Tonsley, SA 5042 (Australia)
+            Prajna Puram, KCG Campus, opp. PRL, Navrangpura, Ahmedabad, Gujarat – 380015
             </a>
           </div>
         </div>
@@ -534,7 +535,7 @@ export default function About() {
       <div className="footer-bottom">
         <div className="footer-bottom-left">
           <div className="text-meta">
-            © 2024 Thedesignify. All rights reserved
+            © 2024 BrandGradient. All rights reserved
           </div>
         </div>
         <div className="line show-tablet" />

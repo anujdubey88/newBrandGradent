@@ -546,7 +546,7 @@ export default function Services() {
               </div>
               <div className="text-meta">
                 <a href="https://www.realestate.com.au/sold/property-apartment-sa-tonsley-139798203">
-                  32 Henry Street, Tonsley, SA 5042 (Australia)
+                Prajna Puram, KCG Campus, opp. PRL, Navrangpura, Ahmedabad, Gujarat – 380015
                 </a>
               </div>
             </div>
@@ -606,7 +606,7 @@ export default function Services() {
           <div className="footer-bottom">
             <div className="footer-bottom-left">
               <div className="text-meta">
-                © 2024 Thedesignify. All rights reserved
+                © 2024 BrandGradient. All rights reserved
               </div>
             </div>
             <div className="line show-tablet" />

@@ -1,10 +1,11 @@
 import React from 'react'
 import { Link } from 'react-router-dom';
+import logo from '../assets/logo/logo.png';
 
 const Navbar = () => {
   return (
     <header className="header">
-      <section className="section-marquee-secondary">
+      {/* <section className="section-marquee-secondary">
         <div className="line" />
         <div
           className="marquee-secondary-inner"
@@ -65,7 +66,7 @@ const Navbar = () => {
           </div>
         </div>
         <div className="line" />
-      </section>
+      </section> */}
       <div className="navbar-wrapper">
         <div className="navbar">
           <header className="navbar-inner">
@@ -80,10 +81,10 @@ const Navbar = () => {
                   className="w-inline-block w--current"
                 >
                   <img
-                    src="./Skøld - Webflow Ecommerce Website Template_files/6576d38ff6d7ce6fc8c0c996_9.svg"
+                    src={logo}
                     loading="eager"
-                    width={100}
-                    height="Auto"
+                    width="Auto"
+                    height={60}
                     alt=""
                     className="navbar-logo-image"
                   />
@@ -106,11 +107,11 @@ const Navbar = () => {
                   </div>
                 </Link>
                 <Link
-                  to="/projects"
+                  to="/portfolio"
                   className="navbar-menu-item-link w-inline-block"
                 >
                   <div className="navbar-menu-item-inner">
-                    <div>Projects</div>
+                    <div>Portfolio</div>
                     <div
                       className="navbar-menut-item-line"
                       style={{ width: "0%" }}

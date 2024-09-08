@@ -1,5 +1,9 @@
 import React from "react";
 import "../App.css";
+import img1 from '../assets/portfolio/Olde-stories-1.jpg'
+import img2 from '../assets/portfolio/Brand-shoot.jpg'
+import img3 from '../assets/portfolio/jewellery.webp'
+import img4 from '../assets/portfolio/web.webp'
 
 export default function HomePage() {
   return (
@@ -611,9 +615,9 @@ export default function HomePage() {
                         <img
                           loading="lazy"
                           alt="Horizon"
-                          src="./Skøld - Webflow Ecommerce Website Template_files/65b0474d4f9ee6d4ffdf9b03_A copy.jpg"
+                          src={img4}
                           sizes="(max-width: 767px) 100vw, 50vw"
-                          srcSet="https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65b0474d4f9ee6d4ffdf9b03_A%20copy-p-500.jpg 500w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65b0474d4f9ee6d4ffdf9b03_A%20copy-p-800.jpg 800w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65b0474d4f9ee6d4ffdf9b03_A%20copy-p-1080.jpg 1080w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65b0474d4f9ee6d4ffdf9b03_A%20copy-p-1600.jpg 1600w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65b0474d4f9ee6d4ffdf9b03_A%20copy.jpg 1799w"
+                          // srcSet="https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65b0474d4f9ee6d4ffdf9b03_A%20copy-p-500.jpg 500w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65b0474d4f9ee6d4ffdf9b03_A%20copy-p-800.jpg 800w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65b0474d4f9ee6d4ffdf9b03_A%20copy-p-1080.jpg 1080w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65b0474d4f9ee6d4ffdf9b03_A%20copy-p-1600.jpg 1600w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65b0474d4f9ee6d4ffdf9b03_A%20copy.jpg 1799w"
                           className="image-cover-link"
                           style={{
                             transform:
@@ -667,9 +671,9 @@ export default function HomePage() {
                             <img
                               loading="lazy"
                               alt="Estee Design"
-                              src="./Skøld - Webflow Ecommerce Website Template_files/65b063704237db77d13cd92f_Untitled-2_01.jpg"
+                              src={img2}
                               sizes="(max-width: 479px) 100vw, (max-width: 767px) 50vw, 25vw"
-                              srcSet="https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65b063704237db77d13cd92f_Untitled-2_01-p-500.jpg 500w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65b063704237db77d13cd92f_Untitled-2_01-p-800.jpg 800w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65b063704237db77d13cd92f_Untitled-2_01-p-1080.jpg 1080w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65b063704237db77d13cd92f_Untitled-2_01.jpg 1600w"
+                              // srcSet="https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65b063704237db77d13cd92f_Untitled-2_01-p-500.jpg 500w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65b063704237db77d13cd92f_Untitled-2_01-p-800.jpg 800w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65b063704237db77d13cd92f_Untitled-2_01-p-1080.jpg 1080w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65b063704237db77d13cd92f_Untitled-2_01.jpg 1600w"
                               className="image-cover-link"
                               style={{
                                 transform:
@@ -721,9 +725,9 @@ export default function HomePage() {
                             <img
                               loading="lazy"
                               alt="Catherine De Meur"
-                              src="./Skøld - Webflow Ecommerce Website Template_files/65af9fb0d290774261e400f3_AA.jpg"
+                              src={img3}
                               sizes="(max-width: 479px) 100vw, (max-width: 767px) 50vw, 25vw"
-                              srcSet="https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65af9fb0d290774261e400f3_AA-p-500.jpg 500w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65af9fb0d290774261e400f3_AA-p-800.jpg 800w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65af9fb0d290774261e400f3_AA-p-1080.jpg 1080w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65af9fb0d290774261e400f3_AA.jpg 1400w"
+                              // srcSet="https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65af9fb0d290774261e400f3_AA-p-500.jpg 500w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65af9fb0d290774261e400f3_AA-p-800.jpg 800w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65af9fb0d290774261e400f3_AA-p-1080.jpg 1080w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65af9fb0d290774261e400f3_AA.jpg 1400w"
                               className="image-cover-link"
                               style={{
                                 transform:
@@ -781,9 +785,9 @@ export default function HomePage() {
                       <img
                         loading="lazy"
                         alt="Monarch"
-                        src="./Skøld - Webflow Ecommerce Website Template_files/65af6a3abc1384117ad7e302_A.jpg"
+                        src={img1}
                         sizes="(max-width: 767px) 100vw, 50vw"
-                        srcSet="https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65af6a3abc1384117ad7e302_A-p-500.jpg 500w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65af6a3abc1384117ad7e302_A-p-800.jpg 800w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65af6a3abc1384117ad7e302_A.jpg 1051w"
+                        // srcSet="https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65af6a3abc1384117ad7e302_A-p-500.jpg 500w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65af6a3abc1384117ad7e302_A-p-800.jpg 800w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65af6a3abc1384117ad7e302_A.jpg 1051w"
                         className="image-cover-link"
                         style={{
                           transform:
@@ -1209,7 +1213,7 @@ export default function HomePage() {
               </div>
             </div>
           </section>
-          <section className="section-marquee">
+          {/* <section className="section-marquee">
             <div className="line" />
             <div
               className="marquee-inner"
@@ -1230,8 +1234,8 @@ export default function HomePage() {
               <div className="marquee-heading">Feedback</div>
               <div className="marquee-heading outline">Feedback</div>
             </div>
-          </section>
-          <section className="section-home-testimonials">
+          </section> */}
+          {/* <section className="section-home-testimonials">
             <div className="line" />
             <div className="home-testimonials-grid">
               <div
@@ -1748,7 +1752,14 @@ export default function HomePage() {
                           </h3>
                         </div>
                         <div>
-                          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Neque ipsam, ducimus at officia nulla temporibus consectetur. Reprehenderit, minima. Provident aliquam suscipit nobis animi vero ratione eum vel odit nulla velit!
+                          Working with The Designify was a game-changer for our
+                          small business. They took the time to understand the
+                          unique personality of our brand and created a brand
+                          identity that not only reflected our values but also
+                          resonated with our local community. The design
+                          elements, from the logo to the color palette, have
+                          given our cafe a fresh and inviting look. We are
+                          continuously receiving numerous compliments...
                         </div>
                       </div>
                       <div className="home-testimonials-item-author">
@@ -1899,7 +1910,7 @@ export default function HomePage() {
                 </div>
               </div>
             </div>
-          </section>
+          </section> */}
         </main>
         <div className="footer">
           <div className="line" />
@@ -1925,7 +1936,7 @@ export default function HomePage() {
               </div>
               <div className="text-meta">
                 <a href="https://www.realestate.com.au/sold/property-apartment-sa-tonsley-139798203">
-                  32 Henry Street, Tonsley, SA 5042 (Australia)
+                Prajna Puram, KCG Campus, opp. PRL, Navrangpura, Ahmedabad, Gujarat – 380015
                 </a>
               </div>
             </div>
@@ -1985,7 +1996,7 @@ export default function HomePage() {
           <div className="footer-bottom">
             <div className="footer-bottom-left">
               <div className="text-meta">
-                © 2024 Thedesignify. All rights reserved
+                © 2024 BrandGradient. All rights reserved
               </div>
             </div>
             <div className="line show-tablet" />
