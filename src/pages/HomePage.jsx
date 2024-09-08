@@ -1748,14 +1748,7 @@ export default function HomePage() {
                           </h3>
                         </div>
                         <div>
-                          Working with The Designify was a game-changer for our
-                          small business. They took the time to understand the
-                          unique personality of our brand and created a brand
-                          identity that not only reflected our values but also
-                          resonated with our local community. The design
-                          elements, from the logo to the color palette, have
-                          given our cafe a fresh and inviting look. We are
-                          continuously receiving numerous compliments...
+                          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Neque ipsam, ducimus at officia nulla temporibus consectetur. Reprehenderit, minima. Provident aliquam suscipit nobis animi vero ratione eum vel odit nulla velit!
                         </div>
                       </div>
                       <div className="home-testimonials-item-author">
