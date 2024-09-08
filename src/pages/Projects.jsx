@@ -1,16 +1,35 @@
 import React from "react";
-import { Link } from "react-router-dom";
-
-const pages = [
-  "Olde-Stories",
-  "Jeweelery Shoot",
-  "Brand Shoot",
-  "Web Design",
-  "Web Development",
-  "Banners",
-];
+import oldeStories from "./../assets/portfolio/Olde-stories-1.jpg";
+import jewelleryShoot from "./../assets/portfolio/jewellery.webp";
+import brandShoot from "./../assets/portfolio/Brand-shoot.jpg";
+import webDev from "./../assets/portfolio/background-of-it-development-office-2021-09-24-04-09-46-utc.jpg";
+import webDesign from "./../assets/portfolio/web.webp";
+import banners from "./../assets/portfolio/flat-500.jpg";
+import { useState } from "react";
+import { Tooltip } from "@mui/material";
 
 export default function Projects() {
+  const [selectedCategory, setSelectedCategory] = useState("brandDesign");
+
+  function changePictures(category) {
+    setSelectedCategory(category);
+  }
+
+  const positionRef = React.useRef({
+    x: 0,
+    y: 0,
+  });
+  const popperRef = React.useRef(null);
+  const areaRef = React.useRef(null);
+
+  const handleMouseMove = (event) => {
+    positionRef.current = { x: event.clientX, y: event.clientY };
+
+    if (popperRef.current != null) {
+      popperRef.current.update();
+    }
+  };
+
   return (
     <>
       {/* saved from url=(0037)https://www.thedesignify.com/projects */}
@@ -88,12 +107,6 @@ export default function Projects() {
             <div className="margin-bottom margin-small">
               <h1 className="heading-large">Projects</h1>
             </div>
-            <div className="max-width-large">
-              <div className="text-size-large">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-                eiusmod tempor incididunt.
-              </div>
-            </div>
           </section>
           <section className="section-projects-categories">
             <div className="line" />
@@ -107,20 +120,44 @@ export default function Projects() {
                   role="list"
                   className="projects-categories-list w-dyn-items"
                 >
-                  {pages.map((page, idx) => {
-                    return (
-                      <>
-                        <div
-                          role="listitem"
-                          className="projects-categories-item w-dyn-item"
-                        >
-                          <Link>
-                            <div className="text-meta">{page}</div>
-                          </Link>
-                        </div>
-                      </>
-                    );
-                  })}
+                  <div
+                    role="listitem"
+                    className="projects-categories-item w-dyn-item"
+                    style={{
+                      height: "50px",
+                      display: "flex",
+                      justifyContent: "center",
+                      alignItems: "center",
+                      padding: "10px",
+                      cursor: "pointer",
+                    }}
+                  >
+                    <div
+                      className="text-meta"
+                      onClick={() => changePictures("brandDesign")}
+                    >
+                      Brand Design
+                    </div>
+                  </div>
+                  <div
+                    role="listitem"
+                    className="projects-categories-item w-dyn-item"
+                    style={{
+                      height: "50px",
+                      display: "flex",
+                      justifyContent: "center",
+                      alignItems: "center",
+                      padding: "10px",
+                      cursor: "pointer",
+                    }}
+                  >
+                    <div
+                      className="text-meta"
+                      onClick={() => changePictures("web")}
+                    >
+                      Web Design and Development
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
@@ -131,196 +168,204 @@ export default function Projects() {
               id="w-node-_59236c15-aec4-1e9e-9bb6-aa003109f2e3-bb8fc514"
               className="w-dyn-list"
             >
-              <div role="list" className="projects-work-grid w-dyn-items">
-                <div role="listitem" className="projects-work-item w-dyn-item">
-                  <a
-                    data-w-id="59236c15-aec4-1e9e-9bb6-aa003109f2e6"
-                    href="https://www.thedesignify.com/project/monarch"
-                    className="projects-work-item-image-wrapper w-inline-block"
-                  >
-                    <img
-                      loading="lazy"
-                      alt="Monarch"
-                      src="./Projects_files/65af6a3abc1384117ad7e302_A.jpg"
-                      sizes="(max-width: 767px) 100vw, 50vw"
-                      srcSet="https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65af6a3abc1384117ad7e302_A-p-500.jpg 500w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65af6a3abc1384117ad7e302_A-p-800.jpg 800w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65af6a3abc1384117ad7e302_A.jpg 1051w"
-                      className="image-cover-link"
-                      style={{
-                        transform:
-                          "translate3d(0px, 0px, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg, 0deg)",
-                        transformStyle: "preserve-3d",
+              {selectedCategory === "brandDesign" && (
+                <>
+                  <div role="list" className="projects-work-grid w-dyn-items">
+                    {/* <Tooltip
+                      title="Olde-Stories"
+                      placement="top"
+                      arrow
+                      PopperProps={{
+                        popperRef,
+                        anchorEl: {
+                          getBoundingClientRect: () => {
+                            return new DOMRect(
+                              positionRef.current.x,
+                              areaRef.current.getBoundingClientRect().y,
+                              0,
+                              0
+                            );
+                          },
+                        },
                       }}
-                    />
-                    <div
-                      data-w-id="59236c15-aec4-1e9e-9bb6-aa003109f2e8"
-                      className="project-preview-content"
-                      style={{
-                        transform:
-                          "translate3d(0px, 101%, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg, 0deg)",
-                        transformStyle: "preserve-3d",
-                      }}
-                    >
-                      <div className="line" />
-                      <div className="project-preview-content-grid">
-                        <div className="text-meta">Monarch</div>
-                        <div className="icon-1x1-xxsmall w-embed">
-                          <svg
-                            xmlns="http://www.w3.org/2000/svg"
-                            fill="currentColor"
-                            viewBox="0 0 24 24"
-                            width={16}
-                            height={16}
-                          >
-                            <path fill="none" d="M0 0h24v24H0z" />
-                            <path d="M16.004 9.414l-8.607 8.607-1.414-1.414L14.589 8H7.004V6h11v11h-2V9.414z" />
-                          </svg>
-                        </div>
+                    > */}
+                      <div
+                        role="listitem"
+                        className="projects-work-item w-dyn-item"
+                      >
+                        <img
+                          ref={areaRef}
+                          onMouseMove={handleMouseMove}
+                          loading="lazy"
+                          alt="Olde-Stories"
+                          src={oldeStories}
+                          sizes="(max-width: 767px) 100vw, 50vw"
+                          className="image-cover-link"
+                          style={{
+                            transform:
+                              "translate3d(0px, 0px, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg, 0deg)",
+                            transformStyle: "preserve-3d",
+                          }}
+                        />
                       </div>
-                    </div>
-                  </a>
-                </div>
-                <div role="listitem" className="projects-work-item w-dyn-item">
-                  <a
-                    data-w-id="59236c15-aec4-1e9e-9bb6-aa003109f2e6"
-                    href="https://www.thedesignify.com/project/horizon"
-                    className="projects-work-item-image-wrapper w-inline-block"
-                  >
-                    <img
-                      loading="lazy"
-                      alt="Horizon"
-                      src="./Projects_files/65b046475e6aa41bed2fb8f2_A.jpg"
-                      sizes="(max-width: 767px) 100vw, 50vw"
-                      srcSet="https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65b046475e6aa41bed2fb8f2_A-p-500.jpg 500w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65b046475e6aa41bed2fb8f2_A-p-800.jpg 800w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65b046475e6aa41bed2fb8f2_A.jpg 900w"
-                      className="image-cover-link"
-                      style={{
-                        transform:
-                          "translate3d(0px, 0%, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg, 0deg)",
-                        transformStyle: "preserve-3d",
-                      }}
-                    />
+                    {/* </Tooltip> */}
                     <div
-                      data-w-id="59236c15-aec4-1e9e-9bb6-aa003109f2e8"
-                      className="project-preview-content"
-                      style={{
-                        transform:
-                          "translate3d(0px, 101%, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg, 0deg)",
-                        transformStyle: "preserve-3d",
-                      }}
+                      role="listitem"
+                      className="projects-work-item w-dyn-item"
                     >
-                      <div className="line" />
-                      <div className="project-preview-content-grid">
-                        <div className="text-meta">Horizon</div>
-                        <div className="icon-1x1-xxsmall w-embed">
-                          <svg
-                            xmlns="http://www.w3.org/2000/svg"
-                            fill="currentColor"
-                            viewBox="0 0 24 24"
-                            width={16}
-                            height={16}
-                          >
-                            <path fill="none" d="M0 0h24v24H0z" />
-                            <path d="M16.004 9.414l-8.607 8.607-1.414-1.414L14.589 8H7.004V6h11v11h-2V9.414z" />
-                          </svg>
-                        </div>
-                      </div>
+                      {/* <Tooltip
+                        title="Jewellery Shoot"
+                        placement="top"
+                        arrow
+                        PopperProps={{
+                          popperRef,
+                          anchorEl: {
+                            getBoundingClientRect: () => {
+                              return new DOMRect(
+                                positionRef.current.x,
+                                areaRef.current.getBoundingClientRect().y,
+                                0,
+                                0
+                              );
+                            },
+                          },
+                        }}
+                      > */}
+                        <img
+                          ref={areaRef}
+                          onMouseMove={handleMouseMove}
+                          loading="lazy"
+                          alt="Jewellery Shoot"
+                          src={jewelleryShoot}
+                          sizes="(max-width: 767px) 100vw, 50vw"
+                          className="image-cover-link"
+                          style={{
+                            transform:
+                              "translate3d(0px, 0px, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg, 0deg)",
+                            transformStyle: "preserve-3d",
+                          }}
+                        />
+                      {/* </Tooltip> */}
                     </div>
-                  </a>
-                </div>
-                <div role="listitem" className="projects-work-item w-dyn-item">
-                  <a
-                    data-w-id="59236c15-aec4-1e9e-9bb6-aa003109f2e6"
-                    href="https://www.thedesignify.com/project/estee-design"
-                    className="projects-work-item-image-wrapper w-inline-block"
-                  >
-                    <img
-                      loading="lazy"
-                      alt="Estee Design"
-                      src="./Projects_files/65b063704237db77d13cd92f_Untitled-2_01.jpg"
-                      sizes="(max-width: 767px) 100vw, 50vw"
-                      srcSet="https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65b063704237db77d13cd92f_Untitled-2_01-p-500.jpg 500w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65b063704237db77d13cd92f_Untitled-2_01-p-800.jpg 800w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65b063704237db77d13cd92f_Untitled-2_01-p-1080.jpg 1080w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65b063704237db77d13cd92f_Untitled-2_01.jpg 1600w"
-                      className="image-cover-link"
-                      style={{
-                        transform:
-                          "translate3d(0px, 0px, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg, 0deg)",
-                        transformStyle: "preserve-3d",
-                      }}
-                    />
                     <div
-                      data-w-id="59236c15-aec4-1e9e-9bb6-aa003109f2e8"
-                      className="project-preview-content"
-                      style={{
-                        transform:
-                          "translate3d(0px, 101%, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg, 0deg)",
-                        transformStyle: "preserve-3d",
-                      }}
+                      role="listitem"
+                      className="projects-work-item w-dyn-item"
                     >
-                      <div className="line" />
-                      <div className="project-preview-content-grid">
-                        <div className="text-meta">Estee Design</div>
-                        <div className="icon-1x1-xxsmall w-embed">
-                          <svg
-                            xmlns="http://www.w3.org/2000/svg"
-                            fill="currentColor"
-                            viewBox="0 0 24 24"
-                            width={16}
-                            height={16}
-                          >
-                            <path fill="none" d="M0 0h24v24H0z" />
-                            <path d="M16.004 9.414l-8.607 8.607-1.414-1.414L14.589 8H7.004V6h11v11h-2V9.414z" />
-                          </svg>
-                        </div>
-                      </div>
+                      {/* <Tooltip
+                        title="Brand Shoot"
+                        placement="top"
+                        arrow
+                        PopperProps={{
+                          popperRef,
+                          anchorEl: {
+                            getBoundingClientRect: () => {
+                              return new DOMRect(
+                                positionRef.current.x,
+                                areaRef.current.getBoundingClientRect().y,
+                                0,
+                                0
+                              );
+                            },
+                          },
+                        }}
+                      > */}
+                        <img
+                          ref={areaRef}
+                          onMouseMove={handleMouseMove}
+                          loading="lazy"
+                          alt="Brand Shoot"
+                          src={brandShoot}
+                          sizes="(max-width: 767px) 100vw, 50vw"
+                          className="image-cover-link"
+                          style={{
+                            transform:
+                              "translate3d(0px, 0px, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg, 0deg)",
+                            transformStyle: "preserve-3d",
+                          }}
+                        />
+                      {/* </Tooltip> */}
                     </div>
-                  </a>
-                </div>
-                <div role="listitem" className="projects-work-item w-dyn-item">
-                  <a
-                    data-w-id="59236c15-aec4-1e9e-9bb6-aa003109f2e6"
-                    href="https://www.thedesignify.com/project/catherinedemeur"
-                    className="projects-work-item-image-wrapper w-inline-block"
-                  >
-                    <img
-                      loading="lazy"
-                      alt="Catherine De Meur"
-                      src="./Projects_files/65af9fb0d290774261e400f3_AA.jpg"
-                      sizes="(max-width: 767px) 100vw, 50vw"
-                      srcSet="https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65af9fb0d290774261e400f3_AA-p-500.jpg 500w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65af9fb0d290774261e400f3_AA-p-800.jpg 800w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65af9fb0d290774261e400f3_AA-p-1080.jpg 1080w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65af9fb0d290774261e400f3_AA.jpg 1400w"
-                      className="image-cover-link"
-                      style={{
-                        transform:
-                          "translate3d(0px, 0px, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg, 0deg)",
-                        transformStyle: "preserve-3d",
-                      }}
-                    />
                     <div
-                      data-w-id="59236c15-aec4-1e9e-9bb6-aa003109f2e8"
-                      className="project-preview-content"
-                      style={{
-                        transform:
-                          "translate3d(0px, 101%, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg, 0deg)",
-                        transformStyle: "preserve-3d",
-                      }}
+                      role="listitem"
+                      className="projects-work-item w-dyn-item"
                     >
-                      <div className="line" />
-                      <div className="project-preview-content-grid">
-                        <div className="text-meta">Catherine De Meur</div>
-                        <div className="icon-1x1-xxsmall w-embed">
-                          <svg
-                            xmlns="http://www.w3.org/2000/svg"
-                            fill="currentColor"
-                            viewBox="0 0 24 24"
-                            width={16}
-                            height={16}
-                          >
-                            <path fill="none" d="M0 0h24v24H0z" />
-                            <path d="M16.004 9.414l-8.607 8.607-1.414-1.414L14.589 8H7.004V6h11v11h-2V9.414z" />
-                          </svg>
-                        </div>
-                      </div>
+                      {/* <Tooltip
+                        title="Banners"
+                        placement="top"
+                        arrow
+                        PopperProps={{
+                          popperRef,
+                          anchorEl: {
+                            getBoundingClientRect: () => {
+                              return new DOMRect(
+                                positionRef.current.x,
+                                areaRef.current.getBoundingClientRect().y,
+                                0,
+                                0
+                              );
+                            },
+                          },
+                        }}
+                      > */}
+                        <img
+                          ref={areaRef}
+                          onMouseMove={handleMouseMove}
+                          loading="lazy"
+                          alt="Banners"
+                          src={banners}
+                          sizes="(max-width: 767px) 100vw, 50vw"
+                          className="image-cover-link"
+                          style={{
+                            transform:
+                              "translate3d(0px, 0px, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg, 0deg)",
+                            transformStyle: "preserve-3d",
+                          }}
+                        />
+                      {/* </Tooltip> */}
                     </div>
-                  </a>
-                </div>
-              </div>
+                  </div>
+                </>
+              )}
+              {selectedCategory === "web" && (
+                <>
+                  <div role="list" className="projects-work-grid w-dyn-items">
+                    <div
+                      role="listitem"
+                      className="projects-work-item w-dyn-item"
+                    >
+                      <img
+                        loading="lazy"
+                        alt="Monarch"
+                        src={webDesign}
+                        sizes="(max-width: 767px) 100vw, 50vw"
+                        className="image-cover-link"
+                        style={{
+                          transform:
+                            "translate3d(0px, 0px, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg, 0deg)",
+                          transformStyle: "preserve-3d",
+                        }}
+                      />
+                    </div>
+                    <div
+                      role="listitem"
+                      className="projects-work-item w-dyn-item"
+                    >
+                      <img
+                        loading="lazy"
+                        alt="Monarch"
+                        src={webDev}
+                        sizes="(max-width: 767px) 100vw, 50vw"
+                        className="image-cover-link"
+                        style={{
+                          transform:
+                            "translate3d(0px, 0px, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg, 0deg)",
+                          transformStyle: "preserve-3d",
+                        }}
+                      />
+                    </div>
+                  </div>
+                </>
+              )}
             </div>
           </section>
           <div className="banner-circle-wrapper">
