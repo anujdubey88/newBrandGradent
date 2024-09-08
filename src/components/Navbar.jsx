@@ -1,4 +1,5 @@
 import React from 'react'
+import { Link } from 'react-router-dom';
 
 const Navbar = () => {
   return (
@@ -95,8 +96,17 @@ const Navbar = () => {
               className="navbar-right"
             >
               <nav className="navbar-menu">
-                <a
-                  href="http://localhost:3000/projects"
+                <Link to="/" className="navbar-menu-item-link w-inline-block">
+                  <div className="navbar-menu-item-inner">
+                    <div>Home</div>
+                    <div
+                      className="navbar-menut-item-line"
+                      style={{ width: "0%", height: 1 }}
+                    />
+                  </div>
+                </Link>
+                <Link
+                  to="/projects"
                   className="navbar-menu-item-link w-inline-block"
                 >
                   <div className="navbar-menu-item-inner">
@@ -106,9 +116,9 @@ const Navbar = () => {
                       style={{ width: "0%" }}
                     />
                   </div>
-                </a>
-                <a
-                  href="http://localhost:3000/services"
+                </Link>
+                <Link
+                  to="/services"
                   className="navbar-menu-item-link w-inline-block"
                 >
                   <div className="navbar-menu-item-inner">
@@ -118,9 +128,8 @@ const Navbar = () => {
                       style={{ width: "0%" }}
                     />
                   </div>
-                </a>
-                <a
-                  href="http://localhost:3000/about"
+                </Link>
+                <Link to="about"
                   className="navbar-menu-item-link w-inline-block"
                 >
                   <div className="navbar-menu-item-inner">
@@ -130,8 +139,8 @@ const Navbar = () => {
                       style={{ width: "0%", height: 1 }}
                     />
                   </div>
-                </a>
-                <a
+                </Link>
+                {/* <a
                   href="http://localhost:3000/shop"
                   className="navbar-menu-item-link w-inline-block"
                 >
@@ -142,7 +151,7 @@ const Navbar = () => {
                       style={{ width: "0%", height: 1 }}
                     />
                   </div>
-                </a>
+                </a> */}
               </nav>
               <div className="line-vertical hide-tablet" />
               <div

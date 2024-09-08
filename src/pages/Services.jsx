@@ -1,4 +1,5 @@
 import React from "react";
+import './service.css'
 
 export default function Services() {
   return (
@@ -154,7 +155,7 @@ export default function Services() {
                 className="services-services-item-title-wrapper"
               >
                 <div className="services-services-item-title">01</div>
-                <h2 className="services-services-item-title">Logo Design</h2>
+                <h2 className="services-services-item-title">Branding and Advertising</h2>
                 <div className="services-services-item-title-icon">
                   <div
                     id="w-node-ae784fae-b0ca-4143-875a-96b774421db5-bb8fc54a"
@@ -198,26 +199,19 @@ export default function Services() {
                   <div className="services-services-item-content-inner">
                     <div className="margin-bottom margin-huge">
                       <div className="text-meta">
-                        No shortcuts, no templates, no clip-art, no nonsense.
+                      LET’S BUILD BRAND & REACH THE AUDIENCE
                       </div>
                     </div>
                     <div className="text-rich-text w-richtext">
                       <p>
-                        We create simple, memorable and appropriate logo designs
-                        that used in a variety of sizes and colours. Our proven
-                        design process, driven by our talented team of designers
-                        has made us an award winning logo design agnecy with
-                        experience in various styles, across all industries,
-                        throughout the world. We create 100% unique designs from
-                        scratch, resulting in a memorable masterpiece to proudly
-                        represent your brand identity symbol. The logo design
-                        package includes:
+                      Branding and advertising are vital for establishing a distinct brand identity and effectively promoting it to a wide audience. Through branding, we will help your business create a unique persona and build customer loyalty. We will provide effective advertising to help your business communicate its brand message, generate awareness, and drive customer engagement and conversions. Thus contributing to your brand visibility, credibility, and business growth.
+                      The Importance of Branding & Advertising:
                       </p>
                       <ul role="list">
-                        <li>Logo design</li>
-                        <li>Secondary Logo</li>
-                        <li>Colour Palettes</li>
-                        <li>Logo Uses &amp; Guidelines</li>
+                        <li>Business Growth and Success</li>
+                        <li>Brand Differentiation</li>
+                        <li>Increased Market Visibility</li>
+                        <li>Customer Recognition and Trust</li>
                       </ul>
                     </div>
                   </div>
@@ -232,7 +226,7 @@ export default function Services() {
               >
                 <div className="services-services-item-title">02</div>
                 <h2 className="services-services-item-title">
-                  Premium Brand Identity
+                Social Media Marketing
                 </h2>
                 <div className="services-services-item-title-icon">
                   <div
@@ -275,32 +269,20 @@ export default function Services() {
                   <div className="services-services-item-content-inner">
                     <div className="margin-bottom margin-huge">
                       <div className="text-meta">
-                        Our most beloved passion - creating brand identities
-                        from the ground up.
+                      MARK YOUR DIGITAL PRESENCE WITH GRADIENTS
                       </div>
                     </div>
                     <div className="text-rich-text w-richtext">
                       <p>
-                        Perfect for new businesses or those who are looking for
-                        a fresh brand identity, our brand identity design
-                        services includes all creative design services that you
-                        need. The brand identity includes:
+                      Social media marketing maximises brand reach and customer engagement through compelling content creation, targeted advertising, and interactive communication. We will help promote your brand, engages audiences, and drives business growth in the digital landscape. The Importance of Social Media Marketing:
                         <br />
                       </p>
                       <ul role="list">
-                        <li>Logo Design</li>
-                        <li>Secondary Logo</li>
-                        <li>Typography</li>
-                        <li>Color Palette</li>
-                        <li>Iconography</li>
-                        <li>Pattern Design</li>
-                        <li>Premier Brand Guidelines</li>
-                        <li>Signage</li>
-                        <li>Business Card</li>
-                        <li>Letterheads</li>
-                        <li>Envelopes</li>
-                        <li>Social Media Layout</li>
-                        <li>Email Signature &amp; more...</li>
+                        <li>Increased Brand Awareness</li>
+                        <li>Targeted Audience Engagement</li>
+                        <li>Cost-Effective Marketing</li>
+                        <li>Improved Customer Loyalty</li>
+                        
                       </ul>
                     </div>
                   </div>
@@ -310,16 +292,16 @@ export default function Services() {
             </div>
             <div className="services-services-item">
               <div
-                id="w-node-_44ad3f43-84f7-1711-53f0-6f96378db704-bb8fc54a"
+                id="w-node-_1cb517bb-3601-29b6-1aa6-7729dd14480e-bb8fc54a"
                 className="services-services-item-title-wrapper"
               >
                 <div className="services-services-item-title">03</div>
                 <h2 className="services-services-item-title">
-                  Packaging Design
+                Commercial Photography
                 </h2>
                 <div className="services-services-item-title-icon">
                   <div
-                    id="w-node-_44ad3f43-84f7-1711-53f0-6f96378db70a-bb8fc54a"
+                    id="w-node-_1cb517bb-3601-29b6-1aa6-7729dd144814-bb8fc54a"
                     className="icon-1x1-medium w-embed"
                   >
                     <svg
@@ -342,89 +324,13 @@ export default function Services() {
                 <div className="line" />
                 <div className="services-services-item-content">
                   <div
-                    id="w-node-_44ad3f43-84f7-1711-53f0-6f96378db70e-bb8fc54a"
+                    id="w-node-_1cb517bb-3601-29b6-1aa6-7729dd144818-bb8fc54a"
                     className="image-wrapper"
                   >
                     <img
-                      src="./Services_files/6567e8442f8754395539c707_service-01.webp"
+                      src="./Services_files/65c2a91f6924c7304c53256a_Gif.gif"
                       loading="lazy"
-                      id="w-node-_44ad3f43-84f7-1711-53f0-6f96378db70f-bb8fc54a"
-                      sizes="(max-width: 991px) 100vw, 25vw"
-                      alt="Service"
-                      srcSet="https://assets-global.website-files.com/6567e8442f8754395539c6a9/6567e8442f8754395539c707_service-01-p-500.webp 500w, https://assets-global.website-files.com/6567e8442f8754395539c6a9/6567e8442f8754395539c707_service-01-p-800.webp 800w, https://assets-global.website-files.com/6567e8442f8754395539c6a9/6567e8442f8754395539c707_service-01-p-1080.webp 1080w, https://assets-global.website-files.com/6567e8442f8754395539c6a9/6567e8442f8754395539c707_service-01-p-1600.webp 1600w, https://assets-global.website-files.com/6567e8442f8754395539c6a9/6567e8442f8754395539c707_service-01.webp 1800w"
-                      className="image-cover"
-                    />
-                  </div>
-                  <div className="line-vertical hide-tablet" />
-                  <div className="line show-tablet" />
-                  <div className="services-services-item-content-inner">
-                    <div className="margin-bottom margin-huge">
-                      <div className="text-meta">
-                        We create packaging with purpose and personality.
-                      </div>
-                    </div>
-                    <div className="text-rich-text w-richtext">
-                      <p>
-                        We produce bold and beautiful packaging which stands out
-                        on the shelf and increases your presence in a crowded
-                        market place.
-                      </p>
-                      <p>
-                        It’s no secret that your packaging is often the first
-                        and last chance to make a sale. A lot is riding on your
-                        packaging to do its job well. A good piece of packaging
-                        design must succeed at multiple stages to persuade a
-                        consumer to buy your product. Firstly it needs to catch
-                        the eye of the passer-by, then clearly communicate what
-                        the product is, why they should care, why your product
-                        is better to one sitting next to it, and finally, give
-                        them a reason to take action.
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div className="line" />
-            </div>
-            <div className="services-services-item">
-              <div
-                id="w-node-_5fcc6b5c-b581-060e-1972-780f6fb545ee-bb8fc54a"
-                className="services-services-item-title-wrapper"
-              >
-                <div className="services-services-item-title">04</div>
-                <h2 className="services-services-item-title">Logo Animation</h2>
-                <div className="services-services-item-title-icon">
-                  <div
-                    id="w-node-_5fcc6b5c-b581-060e-1972-780f6fb545f4-bb8fc54a"
-                    className="icon-1x1-medium w-embed"
-                  >
-                    <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      fill="currentColor"
-                      viewBox="0 0 24 24"
-                      width={28}
-                      height={28}
-                    >
-                      <path fill="none" d="M0 0h24v24H0z" />
-                      <path d="M11 11V5h2v6h6v2h-6v6h-2v-6H5v-2z" />
-                    </svg>
-                  </div>
-                </div>
-              </div>
-              <div
-                className="services-services-item-content-wrapper"
-                style={{ width: "100%", height: 0 }}
-              >
-                <div className="line" />
-                <div className="services-services-item-content">
-                  <div
-                    id="w-node-_5fcc6b5c-b581-060e-1972-780f6fb545f8-bb8fc54a"
-                    className="image-wrapper"
-                  >
-                    <img
-                      src="./Services_files/65b1f2d76e5d9cf5fd1e5bd4_02Insta-ezgif.com-optimize.gif"
-                      loading="lazy"
-                      id="w-node-_5fcc6b5c-b581-060e-1972-780f6fb545f9-bb8fc54a"
+                      id="w-node-_1cb517bb-3601-29b6-1aa6-7729dd144819-bb8fc54a"
                       alt=""
                       className="image-cover"
                     />
@@ -433,22 +339,162 @@ export default function Services() {
                   <div className="line show-tablet" />
                   <div className="services-services-item-content-inner">
                     <div className="margin-bottom margin-huge">
-                      <div className="text-meta">Monthly Support</div>
+                      <div className="text-meta">
+                      LET US CAPTURE THE ESSENCE OF YOUR BRAND AND BRING YOUR VISION TO LIFE.
+                      </div>
                     </div>
                     <div className="text-rich-text w-richtext">
                       <p>
-                        A logo design animation helps to increase memorability,
-                        brand awareness, improve storytelling, and create an
-                        original image for a brand. We make it work efficiently
-                        and don’t forget to consider the factors like business
-                        goals and personality of brand. You can use your
-                        animated logo in a number of effective ways;&nbsp;
+                      Experience the transformative impact of commercial photography on your brand’s success. We understand the significance and deliver commercial photography in capturing attention, conveying messages, and driving consumer interest. We have a team of experienced photographers who plays a crucial role in visual storytelling and image creation, helping businesses achieve remarkable success. The Importance of Commercial Photography:
+                        <br />
                       </p>
                       <ul role="list">
-                        <li>Email Signatures</li>
-                        <li>Video Intro/Outros</li>
-                        <li>On your website</li>
-                        <li>Social Media &amp; more...</li>
+                        <li>Product Promotion and Sales</li>
+                        <li>Professionalism and Credibility</li>
+                        <li>Visual Appeal and Impact</li>
+                        <li>Brand Identity and Differentiation</li>
+                        
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div className="line" />
+            </div>
+            <div className="services-services-item">
+              <div
+                id="w-node-_1cb517bb-3601-29b6-1aa6-7729dd14480e-bb8fc54a"
+                className="services-services-item-title-wrapper"
+              >
+                <div className="services-services-item-title">04</div>
+                <h2 className="services-services-item-title">
+                Web Development
+                </h2>
+                <div className="services-services-item-title-icon">
+                  <div
+                    id="w-node-_1cb517bb-3601-29b6-1aa6-7729dd144814-bb8fc54a"
+                    className="icon-1x1-medium w-embed"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      fill="currentColor"
+                      viewBox="0 0 24 24"
+                      width={28}
+                      height={28}
+                    >
+                      <path fill="none" d="M0 0h24v24H0z" />
+                      <path d="M11 11V5h2v6h6v2h-6v6h-2v-6H5v-2z" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+              <div
+                className="services-services-item-content-wrapper"
+                style={{ width: "100%", height: 0 }}
+              >
+                <div className="line" />
+                <div className="services-services-item-content">
+                  <div
+                    id="w-node-_1cb517bb-3601-29b6-1aa6-7729dd144818-bb8fc54a"
+                    className="image-wrapper"
+                  >
+                    <img
+                      src="./Services_files/65c2a91f6924c7304c53256a_Gif.gif"
+                      loading="lazy"
+                      id="w-node-_1cb517bb-3601-29b6-1aa6-7729dd144819-bb8fc54a"
+                      alt=""
+                      className="image-cover"
+                    />
+                  </div>
+                  <div className="line-vertical hide-tablet" />
+                  <div className="line show-tablet" />
+                  <div className="services-services-item-content-inner">
+                    <div className="margin-bottom margin-huge">
+                      <div className="text-meta">
+                      MARK YOUR DIGITAL PRESENCE WITH GRADIENTS
+                      </div>
+                    </div>
+                    <div className="text-rich-text w-richtext">
+                      <p>
+                      Website design and development involves creating and building websites that are visually appealing, user-friendly, and functional. We will help encompasses the entire process of designing, coding and launching a website that meets the specific needs and goals of a business or individual. The goal of website design and development is to create a compelling online presence that engages users, communicates the brand message, and facilitates a positive user experience. The Importance of Web Development:
+                        <br />
+                      </p>
+                      <ul role="list">
+                        <li>Business Growth and Conversions</li>
+                        <li>User Experience and Engagement</li>
+                        <li>First Impression and Brand Image</li>
+                        <li>Online Visibility and Reach</li>
+                        
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div className="line" />
+            </div>
+            <div className="services-services-item">
+              <div
+                id="w-node-_1cb517bb-3601-29b6-1aa6-7729dd14480e-bb8fc54a"
+                className="services-services-item-title-wrapper"
+              >
+                <div className="services-services-item-title">05</div>
+                <h2 className="services-services-item-title">
+                Application Development
+                </h2>
+                <div className="services-services-item-title-icon">
+                  <div
+                    id="w-node-_1cb517bb-3601-29b6-1aa6-7729dd144814-bb8fc54a"
+                    className="icon-1x1-medium w-embed"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      fill="currentColor"
+                      viewBox="0 0 24 24"
+                      width={28}
+                      height={28}
+                    >
+                      <path fill="none" d="M0 0h24v24H0z" />
+                      <path d="M11 11V5h2v6h6v2h-6v6h-2v-6H5v-2z" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+              <div
+                className="services-services-item-content-wrapper"
+                style={{ width: "100%", height: 0 }}
+              >
+                <div className="line" />
+                <div className="services-services-item-content">
+                  <div
+                    id="w-node-_1cb517bb-3601-29b6-1aa6-7729dd144818-bb8fc54a"
+                    className="image-wrapper"
+                  >
+                    <img
+                      src="./Services_files/65c2a91f6924c7304c53256a_Gif.gif"
+                      loading="lazy"
+                      id="w-node-_1cb517bb-3601-29b6-1aa6-7729dd144819-bb8fc54a"
+                      alt=""
+                      className="image-cover"
+                    />
+                  </div>
+                  <div className="line-vertical hide-tablet" />
+                  <div className="line show-tablet" />
+                  <div className="services-services-item-content-inner">
+                    <div className="margin-bottom margin-huge">
+                      <div className="text-meta">
+                      MARK YOUR DIGITAL PRESENCE WITH GRADIENTS
+                      </div>
+                    </div>
+                    <div className="text-rich-text w-richtext">
+                      <p>
+                      Application development is the art of creating custom solutions through design, coding, and testing. With a focus on user experience and problem-solving, our Application development team deliver solutions that drive business success and optimize processes to become time efficient. Experience the power of our custom Application solutions. The Importance of Web Development:
+                        <br />
+                      </p>
+                      <ul role="list">
+                        <li>Business Growth and Conversions</li>
+                        <li>User Experience and Engagement</li>
+                        <li>First Impression and Brand Image</li>
+                        <li>Online Visibility and Reach</li>
                       </ul>
                     </div>
                   </div>
