@@ -4,8 +4,24 @@ import img1 from '../assets/portfolio/Olde-stories-1.jpg'
 import img2 from '../assets/portfolio/Brand-shoot.jpg'
 import img3 from '../assets/portfolio/jewellery.webp'
 import img4 from '../assets/portfolio/web.webp'
+import process from '../assets/logo/BG.svg'
+import  { useEffect, useState } from 'react';
 
 export default function HomePage() {
+
+  const [scrollPosition, setScrollPosition] = useState(-1);
+
+  const handleScroll = () => {
+    const position = window.scrollY;
+    setScrollPosition(position);
+  };
+
+  useEffect(() => {
+    window.addEventListener('scroll', handleScroll);
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+    };
+  }, []);
   return (
     <>
       {/* saved from url=(0029)http://localhost:3000/ */}
@@ -576,27 +592,26 @@ export default function HomePage() {
             </div>
           </section>
           <section className="section-marquee">
-            <div className="line" />
-            <div
-              className="marquee-inner"
-              style={{
-                willChange: "transform",
-                transform:
-                  "translate3d(10vw, 0px, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg, 0deg)",
-                transformStyle: "preserve-3d",
-              }}
-            >
-              <div className="marquee-heading outline">Selected Work</div>
-              <div className="marquee-heading">Selected Work</div>
-              <div className="marquee-heading outline">Selected Work</div>
-              <div className="marquee-heading">Selected Work</div>
-              <h2 className="marquee-heading outline">Selected Work</h2>
-              <div className="marquee-heading">Selected Work</div>
-              <div className="marquee-heading outline">Selected Work</div>
-              <div className="marquee-heading">Selected Work</div>
-              <div className="marquee-heading outline">Selected Work</div>
-            </div>
-          </section>
+      <div className="line" />
+      <div
+        className="marquee-inner"
+        style={{
+          willChange: "transform",
+          transform: `translate3d(${10 - scrollPosition * 0.05}vw, 0, 0)`,
+          transformStyle: "preserve-3d",
+        }}
+      >
+        <div className="marquee-heading outline">Selected Work</div>
+        <div className="marquee-heading">Selected Work</div>
+        <div className="marquee-heading outline">Selected Work</div>
+        <div className="marquee-heading">Selected Work</div>
+        <h2 className="marquee-heading outline">Selected Work</h2>
+        <div className="marquee-heading">Selected Work</div>
+        <div className="marquee-heading outline">Selected Work</div>
+        <div className="marquee-heading">Selected Work</div>
+        <div className="marquee-heading outline">Selected Work</div>
+      </div>
+    </section>
           <section className="section-home-work">
             <div className="line" />
             <div className="home-work-grid">
@@ -834,7 +849,7 @@ export default function HomePage() {
               style={{
                 willChange: "transform",
                 transform:
-                  "translate3d(10vw, 0px, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg, 0deg)",
+                  `translate3d(${120 - scrollPosition * 0.05}vw, 0, 0)`,
                 transformStyle: "preserve-3d",
               }}
             >
@@ -861,12 +876,12 @@ export default function HomePage() {
                   className="home-process-image-wrapper"
                 >
                   <img
-                    src="./Skøld - Webflow Ecommerce Website Template_files/658bfc13dc011682414086e7_Process Main Page.webp"
+                    src={process}
                     loading="lazy"
                     data-w-id="ef5b6f1c-317d-1f06-390d-4e0bbd55ef02"
                     sizes="(max-width: 991px) 100vw, 50vw"
                     alt=""
-                    srcSet="https://assets-global.website-files.com/6567e8442f8754395539c6a9/658bfc13dc011682414086e7_Process%20Main%20Page-p-500.webp 500w, https://assets-global.website-files.com/6567e8442f8754395539c6a9/658bfc13dc011682414086e7_Process%20Main%20Page-p-800.webp 800w, https://assets-global.website-files.com/6567e8442f8754395539c6a9/658bfc13dc011682414086e7_Process%20Main%20Page-p-1080.webp 1080w, https://assets-global.website-files.com/6567e8442f8754395539c6a9/658bfc13dc011682414086e7_Process%20Main%20Page.webp 1600w"
+                    // srcSet="https://assets-global.website-files.com/6567e8442f8754395539c6a9/658bfc13dc011682414086e7_Process%20Main%20Page-p-500.webp 500w, https://assets-global.website-files.com/6567e8442f8754395539c6a9/658bfc13dc011682414086e7_Process%20Main%20Page-p-800.webp 800w, https://assets-global.website-files.com/6567e8442f8754395539c6a9/658bfc13dc011682414086e7_Process%20Main%20Page-p-1080.webp 1080w, https://assets-global.website-files.com/6567e8442f8754395539c6a9/658bfc13dc011682414086e7_Process%20Main%20Page.webp 1600w"
                     className="image-cover"
                   />
                 </div>
@@ -878,7 +893,7 @@ export default function HomePage() {
                   <div className="home-process-grid-right-inner">
                     <div className="margin-bottom margin-xxhuge">
                       <img
-                        src="./Skøld - Webflow Ecommerce Website Template_files/6567e8442f8754395539c6e3_icon-04.svg"
+                        src={process}
                         loading="lazy"
                         width={80}
                         alt=""
@@ -1171,20 +1186,13 @@ export default function HomePage() {
                   <div className="margin-bottom margin-medium">
                     <div className="max-width-medium">
                       <h2 className="">
-                        Our procedure is characterized by an agile method
-                        combining strategy, design and technology and excellent
-                        people too.
+                      Our procedure is characterized by an agile method combining strategy, design and technology and excellent people too.
                       </h2>
                     </div>
                     <div className="text-rich-text w-richtext">
-                      <p>‍</p>
                       <p>
-                        Our mission is to help passionate business owners create
-                        opportunities to explode their businesses by developing
-                        a professional and effective visual language in their
-                        brands. Our approach is creating simple yet beautiful
-                        logo and brand identities, to deliver a finished product
-                        that goes beyond expectations.
+                      <h4>21+ years of experience‍</h4>
+                      With a blend of corporate, freelance, and product-building experience, our team brings a diverse skill set and a comprehensive understanding of various industries, delivering exceptional results.
                       </p>
                     </div>
                   </div>

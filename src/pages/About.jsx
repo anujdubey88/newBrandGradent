@@ -3,9 +3,23 @@ import Rahul from '../assets/team/rahul.webp'
 import Astha from '../assets/team/Astha.webp'
 import Jeremy from '../assets/team/jeremy.webp'
 import Ankit from '../assets/team/Ankit.webp'
+import { useEffect, useState } from 'react';
 
 
 export default function About() {
+  const [scrollPosition, setScrollPosition] = useState(0);
+
+  const handleScroll = () => {
+    const position = window.scrollY;
+    setScrollPosition(position);
+  };
+
+  useEffect(() => {
+    window.addEventListener('scroll', handleScroll);
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+    };
+  }, []);
   return (
     <>
   {/* saved from url=(0034)https://www.thedesignify.com/about */}
@@ -228,7 +242,7 @@ export default function About() {
             style={{
               willChange: "transform",
               transform:
-                "translate3d(-28.437%, 0px, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg, 0deg)",
+                `translate3d(${10 - scrollPosition * 0.05}vw, 0, 0)`,
               transformStyle: "preserve-3d"
             }}
           >
