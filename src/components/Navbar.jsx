@@ -21,8 +21,8 @@ const Navbar = () => {
               className="navbar-left"
             >
               <div className="navbar-logo">
-                <a
-                  href="http://localhost:3000/"
+                <Link
+                  to="/"
                   aria-current="page"
                   className="w-inline-block w--current"
                 >
@@ -34,7 +34,7 @@ const Navbar = () => {
                     alt=""
                     className="navbar-logo-image"
                   />
-                </a>
+                </Link>
               </div>
             </div>
             <div className="line-vertical" />
@@ -242,7 +242,7 @@ quickCheckoutEnabled
                         Cart
                       </h4>
                       <a
-                        href="http://localhost:3000//#"
+                        href="/"
                         data-node-type="commerce-cart-close-link"
                         role="button"
                         aria-label="Close cart"
@@ -382,7 +382,7 @@ quickCheckoutEnabled
                               </a>
                             </div>
                             <a
-                              href="http://localhost:3000/checkout"
+                              href="/checkout"
                               value="Continue to Checkout"
                               data-node-type="cart-checkout-button"
                               className="w-commerce-commercecartcheckoutbutton button primary large"
@@ -455,12 +455,12 @@ quickCheckoutEnabled
                 id="w-node-_558c007e-88d6-0408-80a8-fe1f6bbe968b-35c6660f"
                 className="navbar-right-button"
               >
-                <a
-                  href="http://localhost:3000/contact"
+                <Link
+                  to="/contact"
                   className="navbar-button w-inline-block"
                 >
                   <div className="button-inner-text">START&nbsp;PROJECT</div>
-                </a>
+                </Link>
               </div>
             </div>
           </header>
