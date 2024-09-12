@@ -287,7 +287,7 @@ export default function HomePage() {
                       </div>
                     </div>
                     <a
-                      href="http://localhost:3000/services"
+                      href="/services"
                       className="button-text w-inline-block"
                     >
                       <div className="button-text-text">More Information</div>
@@ -325,7 +325,7 @@ export default function HomePage() {
                       </div>
                     </div>
                     <a
-                      href="http://localhost:3000/services"
+                      href="/services"
                       className="button-text w-inline-block"
                     >
                       <div className="button-text-text">More Information</div>
@@ -364,7 +364,7 @@ export default function HomePage() {
                       </div>
                     </div>
                     <a
-                      href="http://localhost:3000/services"
+                      href="/services"
                       className="button-text w-inline-block"
                     >
                       <div className="button-text-text">More Information</div>
@@ -403,7 +403,7 @@ export default function HomePage() {
                       </div>
                     </div>
                     <a
-                      href="http://localhost:3000/services"
+                      href="/services"
                       className="button-text w-inline-block"
                     >
                       <div className="button-text-text">More Information</div>
@@ -454,7 +454,7 @@ export default function HomePage() {
                     <div role="listitem" className="w-dyn-item">
                       <a
                         data-w-id="1402785e-5c27-0201-535d-7bd2a75a5166"
-                        href="http://localhost:3000/project/horizon"
+                        href="/webdev"
                         className="home-work-image-left-top w-inline-block"
                       >
                         <img
@@ -510,7 +510,7 @@ export default function HomePage() {
                       <div role="list" className="w-dyn-items">
                         <div role="listitem" className="w-dyn-item">
                           <a
-                            href="http://localhost:3000/project/estee-design"
+                            href="/brand"
                             className="home-work-image-left-bottom w-inline-block"
                           >
                             <img
@@ -564,7 +564,7 @@ export default function HomePage() {
                       <div role="list" className="w-dyn-items">
                         <div role="listitem" className="w-dyn-item">
                           <a
-                            href="http://localhost:3000/project/catherinedemeur"
+                            href="/jewellery"
                             className="home-work-image-left-bottom w-inline-block"
                           >
                             <img
@@ -624,7 +624,7 @@ export default function HomePage() {
                   <div role="listitem" className="w-dyn-item">
                     <a
                       data-w-id="15b23b49-a66a-8694-ae7b-ea847d74047d"
-                      href="http://localhost:3000/project/monarch"
+                      href="/oldStories"
                       className="home-work-image-right w-inline-block"
                     >
                       <img
@@ -935,7 +935,7 @@ export default function HomePage() {
                 </div>
                 <div className="home-process-button">
                   <a
-                    href="http://localhost:3000/contact"
+                    href="/contact"
                     className="button primary large w-inline-block"
                   >
                     <div className="button-inner">
