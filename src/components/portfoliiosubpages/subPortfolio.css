@@ -1,0 +1,131 @@
+.SubPortfolio{
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    margin: 5rem 10rem;
+    width: 100vw;
+}
+.SubPortfolio h1{
+    margin-bottom: 10rem;
+}
+.Banners{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.Banners h1{
+    font-size: 5rem;
+    margin: 5rem;
+}
+
+.banner{
+    justify-content: center;
+    align-items: center;
+}
+.banner img{
+    width: 80vw;
+    justify-content: center;
+    padding: 2rem;
+}
+.brand{
+    width: 100vw;
+    padding: 10vw;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+.brand h1{
+    font-size: 4rem;
+    margin-bottom: 5rem;
+}
+.grid {
+    width: 80vw;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 3rem;
+    justify-items: center; /* Centers grid items along the row */
+    align-items: center; /* Centers grid items along the column */
+  }
+.grid img{
+    width: 25vw;
+    margin: 0 2rem;
+}
+
+.webdev{
+    display: flex;
+    width: 100vw;
+    padding: 2rem;
+    height: 50rem;
+}
+.webdev img{
+    height: 60vh;
+    margin: 3rem;
+}
+.webdev div{
+    width: 60vw;
+    padding: 2rem;
+    align-items: center;
+    justify-content: center;
+
+}
+.webdev div h1{
+    font-size: 3rem;
+    margin: 2rem 0;
+}
+.webdev div h2{
+    font-size: 2rem;
+    margin: 2rem 0 0 0;
+}
+
+
+@media (max-width:900px) {
+    .grid img{
+        width: 80vw;
+    }
+    .brand h1{
+        font-size: 2rem;
+    }
+    .webdev{
+        flex-direction: column;
+        height: 60rem;
+    }
+    .webdev img{
+        width: 80vw;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        margin: 0;
+        padding: 0;
+        height: 30rem;
+    }
+    .webdev div{
+        width: 100vw;
+        height: 30rem;
+    }
+    .webdev div h1{
+        font-size: 2rem;
+    }
+    .webdev div h2{
+        font-size: 1.5rem;
+    }
+}
+@media (max-width:550px){
+    .webdev{
+        height: 70rem;
+    }
+    .webdev img{
+        height: 30rem;
+    }
+    .webdev div{
+        height: 40rem;
+        width: 100vw;
+        margin: 0;
+        padding: 0;
+    }
+    .webdev div h1{
+        font-size: 2rem;
+    }
+    .webdev div h2{
+        font-size: 1.5rem;
+    }
+}

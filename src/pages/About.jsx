@@ -1,5 +1,4 @@
 import React from 'react'
-import Footer from '../components/Footer'
 import Team from '../components/Team';
 
 
@@ -220,7 +219,6 @@ export default function About() {
       </section>
       <Team/>
     </main>
-    <Footer/>
   </div>
 </>
 

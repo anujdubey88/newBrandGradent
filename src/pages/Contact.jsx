@@ -1,5 +1,4 @@
 import React from 'react'
-import Footer from '../components/Footer'
 import Team from '../components/Team'
 
 export default function Contact() {
@@ -172,7 +171,6 @@ export default function Contact() {
       </section>
       <Team/>
     </main>
-    <Footer/>
   </div>
 </>
 

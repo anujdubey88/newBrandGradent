@@ -1,5 +1,4 @@
 import React, {useState} from "react";
-import Footer from "../components/Footer";
 
 export default function Services() {
   const [activeIndex, setActiveIndex] = useState(null);
@@ -544,7 +543,6 @@ export default function Services() {
             </a>
           </div>
         </main>
-        <Footer/>
       </div>
     </>
   );

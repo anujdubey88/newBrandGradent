@@ -5,6 +5,13 @@ import Projects from "./pages/Projects";
 import About from "./pages/About";
 import Services from "./pages/Services";
 import Contact from "./pages/Contact";
+import OldeStories from "./components/portfoliiosubpages/OldeStories";
+import Jewellery from "./components/portfoliiosubpages/Jewellery";
+import Banners from "./components/portfoliiosubpages/Banners"
+import Brand from "./components/portfoliiosubpages/Brand"
+import Webdesign from "./components/portfoliiosubpages/Webdesign"
+import Webdev from "./components/portfoliiosubpages/Webdev"
+import Footer from "./components/Footer";
 
 
 function App() {
@@ -17,7 +24,15 @@ function App() {
         <Route path="/about" element={<About/>}/>
         <Route path="/services" element={<Services/>}/>
         <Route path="/contact" element={<Contact/>}></Route>
+        <Route path="/oldStories" element={<OldeStories/>}></Route>
+        <Route path="/jewellery" element= {<Jewellery/>}></Route>
+        <Route path="/brand" element= {<Brand/>}></Route>
+        <Route path="/banner" element= {<Banners/>}></Route>
+        <Route path="/webdesign" element= {<Webdesign/>}></Route>
+        <Route path="/webdev" element= {<Webdev/>}></Route>
+
       </Routes>
+      <Footer/>
     
     </>
   );

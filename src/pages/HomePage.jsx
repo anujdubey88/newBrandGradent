@@ -6,7 +6,6 @@ import img3 from "../assets/portfolio/jewellery.webp";
 import img4 from "../assets/portfolio/web.webp";
 import process from "../assets/logo/BG.svg";
 import { useEffect, useState } from "react";
-import Footer from "../components/Footer";
 
 import Logoslider from "../components/Logoslider";
 
@@ -791,23 +790,11 @@ export default function HomePage() {
                           </h3>
                         </div>
                         <div className="text-rich-text w-richtext">
-                          <p>
-                            To give us the best possible chance of nailing your
-                            brief and creating the perfect design for your
-                            business, we need to gather as much information from
-                            you as possible.
-                          </p>
-                          <p>
-                            Send us the brief or give us a call for an in-depth
-                            chat about your business and what you want your
-                            design to achieve. The information you give us at
-                            this first stage will help us to delve deeper and
-                            gain a detailed understanding of what makes your
-                            business tick. From company history and future goals
-                            to your competition and target audiences, we’ll
-                            discuss it all.
-                            <br />
-                          </p>
+                          <ul>
+                            <li><span>Execution</span></li>
+                            <li><span>Feedback & Iteration</span></li>
+                            <li><span>Final Product</span></li>
+                          </ul>
                         </div>
                       </div>
                     </div>
@@ -847,25 +834,12 @@ export default function HomePage() {
                           </h3>
                         </div>
                         <div className="text-rich-text w-richtext">
-                          <p>
-                            At this stage, we will study your brief in detail,
-                            researching your company, competitors, and target
-                            market. It allows us to make sure that all design
-                            decisions are made with thought and purpose,
-                            highlighting everything unique about your company.{" "}
-                          </p>
-                          <p>
-                            Our exploration here helps us discover ideas that we
-                            can draw on when it comes to drafting the initial
-                            design concepts. We begin by creating a mood board
-                            of images, color palettes, and symbols that resonate
-                            with your brand and represent your industry. Next,
-                            we put pen to paper and create rough sketches of
-                            design concepts. Once we have a few promising ideas
-                            to explore, we refine only the strongest concepts,
-                            providing a smaller selection of high-quality
-                            designs for you to consider.
-                          </p>
+                          <ul>
+                            <li><span>Customer Demographics</span></li>
+                            <li><span>Consumer Behavior</span></li>
+                            <li><span>Competitor Analysis</span></li>
+                            <li><span>Market Trends and Opportunities</span></li>
+                          </ul>
                         </div>
                       </div>
                     </div>
@@ -905,23 +879,11 @@ export default function HomePage() {
                           </h3>
                         </div>
                         <div className="text-rich-text w-richtext">
-                          <p>
-                            Once we’ve finalized your initial designs, we’ll put
-                            together a detailed PDF document to present our
-                            initial ideas. In this document, we will demonstrate
-                            how and why we arrived at our final concepts, and
-                            why we think they would work for your business.
-                          </p>
-                          <p>
-                            We’ll show each design in full color, demonstrating
-                            its versatility and how it could be used in
-                            different applications. We also take the time to
-                            mock up real-world examples for each design concept,
-                            helping you to envision how it will look in use. If
-                            you feel the final design could be tweaked to better
-                            suit your requirements, we’ll be happy to provide
-                            revisions.
-                          </p>
+                          <ul>
+                            <li><span>Research of target audience</span></li>
+                            <li><span>Testing Brand Perception </span></li>
+                            <li><span>Building Strategy</span></li>
+                          </ul>
                         </div>
                       </div>
                     </div>
@@ -961,12 +923,11 @@ export default function HomePage() {
                           </h3>
                         </div>
                         <div className="text-rich-text w-richtext">
-                          <p>
-                            Once you’re completely happy and have chosen your
-                            final design, we’ll send it to you in all
-                            industry-standard file formats ready for print and
-                            digital use.
-                          </p>
+                          <ul>
+                            <li><span>Concept Validation</span></li>
+                            <li><span>Iterative Design</span></li>
+                            <li><span>User Experience</span></li>
+                          </ul>
                         </div>
                       </div>
                     </div>
@@ -1757,7 +1718,6 @@ export default function HomePage() {
             </div>
           </section> */}
         </main>
-        <Footer />
       </div>
     </>
   );

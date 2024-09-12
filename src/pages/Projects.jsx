@@ -6,8 +6,8 @@ import webDev from "./../assets/portfolio/background-of-it-development-office-20
 import webDesign from "./../assets/portfolio/web.webp";
 import banners from "./../assets/portfolio/flat-500.jpg";
 import { useState } from "react";
-import { Tooltip } from "@mui/material";
-import Footer from "../components/Footer";
+import { Link } from "react-router-dom";
+
 
 export default function Projects() {
   const [selectedCategory, setSelectedCategory] = useState("brandDesign");
@@ -33,46 +33,6 @@ export default function Projects() {
 
   return (
     <>
-      {/* saved from url=(0037)https://www.thedesignify.com/projects */}
-      {/* <meta httpEquiv="Content-Type" content="text/html; charset=UTF-8" />
-    <style
-      dangerouslySetInnerHTML={{
-        __html: '.wf-force-outline-none[tabindex="-1"]:focus{outline:none;}'
-      }}
-    />
-    <title>Projects</title>
-    <meta content="Projects" property="og:title" />
-    <meta content="Projects" property="twitter:title" />
-    <meta content="width=device-width, initial-scale=1" name="viewport" />
-    <meta content="Webflow" name="generator" />
-    <link
-      href="./Projects_files/thedesignifytest.webflow.f45de37fb.css"
-      rel="stylesheet"
-      type="text/css"
-    />
-    <style
-      dangerouslySetInnerHTML={{
-        __html:
-          '@media (min-width:992px) {html.w-mod-js:not(.w-mod-ix) [data-w-id="59236c15-aec4-1e9e-9bb6-aa003109f2e8"] {-webkit-transform:translate3d(0, 101%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 101%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 101%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 101%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);}}'
-      }}
-    />
-    <link href="https://fonts.googleapis.com/" rel="preconnect" />
-    <link
-      href="https://fonts.gstatic.com/"
-      rel="preconnect"
-      crossOrigin="anonymous"
-    />
-    <link rel="stylesheet" href="./Projects_files/css" media="all" />
-    <link
-      href="https://cdn.prod.website-files.com/6567e8442f8754395539c6a9/6567e8442f8754395539c702_favicon.png"
-      rel="shortcut icon"
-      type="image/x-icon"
-    />
-    <link
-      href="https://cdn.prod.website-files.com/6567e8442f8754395539c6a9/6567e8442f8754395539c701_webclip.png"
-      rel="apple-touch-icon"
-    /> */}
-      {/* Please keep this css code to improve the font quality*/}
       <style
         dangerouslySetInnerHTML={{
           __html:
@@ -190,10 +150,12 @@ export default function Projects() {
                         },
                       }}
                     > */}
+                    
                       <div
                         role="listitem"
                         className="projects-work-item w-dyn-item"
                       >
+                        <Link to='/oldStories'>
                         <img
                           ref={areaRef}
                           onMouseMove={handleMouseMove}
@@ -208,6 +170,7 @@ export default function Projects() {
                             transformStyle: "preserve-3d",
                           }}
                         />
+                        </Link>
                       </div>
                     {/* </Tooltip> */}
                     <div
@@ -232,6 +195,7 @@ export default function Projects() {
                           },
                         }}
                       > */}
+                      <Link to='/jewellery'>
                         <img
                           ref={areaRef}
                           onMouseMove={handleMouseMove}
@@ -246,6 +210,7 @@ export default function Projects() {
                             transformStyle: "preserve-3d",
                           }}
                         />
+                        </Link>
                       {/* </Tooltip> */}
                     </div>
                     <div
@@ -270,6 +235,7 @@ export default function Projects() {
                           },
                         }}
                       > */}
+                      <Link to='/brand'>
                         <img
                           ref={areaRef}
                           onMouseMove={handleMouseMove}
@@ -284,6 +250,7 @@ export default function Projects() {
                             transformStyle: "preserve-3d",
                           }}
                         />
+                        </Link>
                       {/* </Tooltip> */}
                     </div>
                     <div
@@ -308,6 +275,7 @@ export default function Projects() {
                           },
                         }}
                       > */}
+                      <Link to='/banner'>
                         <img
                           ref={areaRef}
                           onMouseMove={handleMouseMove}
@@ -322,6 +290,7 @@ export default function Projects() {
                             transformStyle: "preserve-3d",
                           }}
                         />
+                        </Link>
                       {/* </Tooltip> */}
                     </div>
                   </div>
@@ -334,6 +303,7 @@ export default function Projects() {
                       role="listitem"
                       className="projects-work-item w-dyn-item"
                     >
+                      <Link to='/webdesign'>
                       <img
                         loading="lazy"
                         alt="Monarch"
@@ -346,11 +316,13 @@ export default function Projects() {
                           transformStyle: "preserve-3d",
                         }}
                       />
+                      </Link>
                     </div>
                     <div
                       role="listitem"
                       className="projects-work-item w-dyn-item"
                     >
+                      <Link to='/webdev'>
                       <img
                         loading="lazy"
                         alt="Monarch"
@@ -363,6 +335,7 @@ export default function Projects() {
                           transformStyle: "preserve-3d",
                         }}
                       />
+                      </Link>
                     </div>
                   </div>
                 </>
@@ -389,7 +362,6 @@ export default function Projects() {
             </a>
           </div>
         </main>
-        <Footer/>
       </div>
     </>
   );
