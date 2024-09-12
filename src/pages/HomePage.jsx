@@ -1,28 +1,38 @@
 import React from "react";
 import "../App.css";
-import img1 from '../assets/portfolio/Olde-stories-1.jpg'
-import img2 from '../assets/portfolio/Brand-shoot.jpg'
-import img3 from '../assets/portfolio/jewellery.webp'
-import img4 from '../assets/portfolio/web.webp'
-import process from '../assets/logo/BG.svg'
-import  { useEffect, useState } from 'react';
+import img1 from "../assets/portfolio/Olde-stories-1.jpg";
+import img2 from "../assets/portfolio/Brand-shoot.jpg";
+import img3 from "../assets/portfolio/jewellery.webp";
+import img4 from "../assets/portfolio/web.webp";
+import process from "../assets/logo/BG.svg";
+import { useEffect, useState } from "react";
 import Footer from "../components/Footer";
 
+import Logoslider from "../components/Logoslider";
+
 export default function HomePage() {
-
-  const [scrollPosition, setScrollPosition] = useState(-1);
-
-
+  const [scrollPosition, setScrollPosition] = useState(0);
+  // const [slider, setSlider] = useState(0);
 
   const handleScroll = () => {
     const position = window.scrollY;
     setScrollPosition(position);
   };
 
+  // useEffect(() => { 
+  //   if (slider <= -2600) setSlider(0);
+  //     setSlider((slider - 1)%2600);
+  // }, [slider]);
+
+  // setInterval(() => {
+  //     if (slider === -2600) setSlider(0);
+  //     setSlider(slider - 10);
+  //   }, 100);
+
   useEffect(() => {
-    window.addEventListener('scroll', handleScroll);
+    window.addEventListener("scroll", handleScroll);
     return () => {
-      window.removeEventListener('scroll', handleScroll);
+      window.removeEventListener("scroll", handleScroll);
     };
   }, []);
   return (
@@ -188,163 +198,7 @@ export default function HomePage() {
               </div>
             </div>
           </section>
-          <section className="section-home-clients">
-            <div className="line" />
-            <div className="home-clients-grid">
-              <div className="padding-horizontal padding-xlarge">
-                <div className="padding-vertical padding-large">
-                  <h2 className="text-meta">Brands I’ve worked with</h2>
-                </div>
-              </div>
-              <div className="line show-tablet" />
-              <div className="line-vertical hide-mobile-landscape" />
-              <div className="home-clients-logos">
-                <div
-                  data-w-id="7e3dd3b7-19fd-db9f-a2a1-6db6692c740c"
-                  className="home-clients-logos-grid"
-                  style={{
-                    transform:
-                      "translate3d(-743.145px, 0px, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg, 0deg)",
-                    transformStyle: "preserve-3d",
-                    willChange: "transform",
-                  }}
-                >
-                  <div className="home-clients-logos-inner">
-                    <img
-                      src="./Skøld - Webflow Ecommerce Website Template_files/6583896e6987d5bb9ffb7582_freelancer logo.svg"
-                      loading="eager"
-                      alt=""
-                      height={60}
-                      className="home-clients-logo-image"
-                    />
-                    <img
-                      src="./Skøld - Webflow Ecommerce Website Template_files/65838961043fa8662835c553_upwork logo.svg"
-                      loading="eager"
-                      alt=""
-                      height={60}
-                      className="home-clients-logo-image"
-                    />
-                    <img
-                      src="./Skøld - Webflow Ecommerce Website Template_files/658262096ac8137761c1834a_testimonial logo 4.svg"
-                      loading="eager"
-                      alt=""
-                      height={60}
-                      className="home-clients-logo-image"
-                    />
-                    <img
-                      src="./Skøld - Webflow Ecommerce Website Template_files/658262224467f564df59b561_testimonial logo 5.svg"
-                      loading="eager"
-                      alt=""
-                      height={30}
-                      className="home-clients-logo-image"
-                    />
-                    <img
-                      src="./Skøld - Webflow Ecommerce Website Template_files/65825bd2e117e088d9ffee9b_testimonial logo 1.svg"
-                      loading="eager"
-                      alt=""
-                      height={50}
-                      className="home-clients-logo-image"
-                    />
-                    <img
-                      src="./Skøld - Webflow Ecommerce Website Template_files/658260eef0d0281fc936e299_testimonial logo 2.svg"
-                      loading="eager"
-                      alt=""
-                      height={60}
-                      className="home-clients-logo-image"
-                    />
-                  </div>
-                  <div className="home-clients-logos-inner">
-                    <img
-                      src="./Skøld - Webflow Ecommerce Website Template_files/6583896e6987d5bb9ffb7582_freelancer logo.svg"
-                      loading="eager"
-                      alt=""
-                      height={60}
-                      className="home-clients-logo-image"
-                    />
-                    <img
-                      src="./Skøld - Webflow Ecommerce Website Template_files/65838961043fa8662835c553_upwork logo.svg"
-                      loading="eager"
-                      alt=""
-                      height={60}
-                      className="home-clients-logo-image"
-                    />
-                    <img
-                      src="./Skøld - Webflow Ecommerce Website Template_files/658262096ac8137761c1834a_testimonial logo 4.svg"
-                      loading="eager"
-                      alt=""
-                      height={60}
-                      className="home-clients-logo-image"
-                    />
-                    <img
-                      src="./Skøld - Webflow Ecommerce Website Template_files/658262224467f564df59b561_testimonial logo 5.svg"
-                      loading="eager"
-                      alt=""
-                      height={30}
-                      className="home-clients-logo-image"
-                    />
-                    <img
-                      src="./Skøld - Webflow Ecommerce Website Template_files/65825bd2e117e088d9ffee9b_testimonial logo 1.svg"
-                      loading="eager"
-                      alt=""
-                      height={50}
-                      className="home-clients-logo-image"
-                    />
-                    <img
-                      src="./Skøld - Webflow Ecommerce Website Template_files/658260eef0d0281fc936e299_testimonial logo 2.svg"
-                      loading="eager"
-                      alt=""
-                      height={60}
-                      className="home-clients-logo-image"
-                    />
-                  </div>
-                  <div className="home-clients-logos-inner">
-                    <img
-                      src="./Skøld - Webflow Ecommerce Website Template_files/6567e8442f8754395539c6c3_client-01.svg"
-                      loading="eager"
-                      alt="Client Logo"
-                      height={60}
-                      className="home-clients-logo-image"
-                    />
-                    <img
-                      src="./Skøld - Webflow Ecommerce Website Template_files/6567e8442f8754395539c6c5_client-02.svg"
-                      loading="eager"
-                      alt="Client Logo"
-                      height={60}
-                      className="home-clients-logo-image"
-                    />
-                    <img
-                      src="./Skøld - Webflow Ecommerce Website Template_files/6567e8442f8754395539c6b4_client-03.svg"
-                      loading="eager"
-                      alt="Client Logo"
-                      height={60}
-                      className="home-clients-logo-image"
-                    />
-                    <img
-                      src="./Skøld - Webflow Ecommerce Website Template_files/6567e8442f8754395539c6c7_client-04.svg"
-                      loading="eager"
-                      alt="Client Logo"
-                      height={60}
-                      className="home-clients-logo-image"
-                    />
-                    <img
-                      src="./Skøld - Webflow Ecommerce Website Template_files/6567e8442f8754395539c6b3_client-06.svg"
-                      loading="eager"
-                      alt="Client Logo"
-                      height={60}
-                      className="home-clients-logo-image"
-                    />
-                    <img
-                      src="./Skøld - Webflow Ecommerce Website Template_files/6567e8442f8754395539c6c4_client-05.svg"
-                      loading="eager"
-                      alt="Client Logo"
-                      height={30}
-                      className="home-clients-logo-image last"
-                    />
-                  </div>
-                </div>
-              </div>
-            </div>
-          </section>
+          <Logoslider/>
           <section className="section-home-services">
             <div className="line" />
             <div className="home-services-grid">
@@ -569,26 +423,26 @@ export default function HomePage() {
             </div>
           </section>
           <section className="section-marquee">
-      <div className="line" />
-      <div
-        className="marquee-inner"
-        style={{
-          willChange: "transform",
-          transform: `translate3d(${10 - scrollPosition * 0.05}vw, 0, 0)`,
-          transformStyle: "preserve-3d",
-        }}
-      >
-        <div className="marquee-heading outline">Selected Work</div>
-        <div className="marquee-heading">Selected Work</div>
-        <div className="marquee-heading outline">Selected Work</div>
-        <div className="marquee-heading">Selected Work</div>
-        <h2 className="marquee-heading outline">Selected Work</h2>
-        <div className="marquee-heading">Selected Work</div>
-        <div className="marquee-heading outline">Selected Work</div>
-        <div className="marquee-heading">Selected Work</div>
-        <div className="marquee-heading outline">Selected Work</div>
-      </div>
-    </section>
+            <div className="line" />
+            <div
+              className="marquee-inner"
+              style={{
+                willChange: "transform",
+                transform: `translate3d(${10 - scrollPosition * 0.05}vw, 0, 0)`,
+                transformStyle: "preserve-3d",
+              }}
+            >
+              <div className="marquee-heading outline">Selected Work</div>
+              <div className="marquee-heading">Selected Work</div>
+              <div className="marquee-heading outline">Selected Work</div>
+              <div className="marquee-heading">Selected Work</div>
+              <h2 className="marquee-heading outline">Selected Work</h2>
+              <div className="marquee-heading">Selected Work</div>
+              <div className="marquee-heading outline">Selected Work</div>
+              <div className="marquee-heading">Selected Work</div>
+              <div className="marquee-heading outline">Selected Work</div>
+            </div>
+          </section>
           <section className="section-home-work">
             <div className="line" />
             <div className="home-work-grid">
@@ -825,8 +679,9 @@ export default function HomePage() {
               className="marquee-inner"
               style={{
                 willChange: "transform",
-                transform:
-                  `translate3d(${120 - scrollPosition * 0.05}vw, 0, 0)`,
+                transform: `translate3d(${
+                  120 - scrollPosition * 0.05
+                }vw, 0, 0)`,
                 transformStyle: "preserve-3d",
               }}
             >
@@ -1163,13 +1018,18 @@ export default function HomePage() {
                   <div className="margin-bottom margin-medium">
                     <div className="max-width-medium">
                       <h2 className="">
-                      Our procedure is characterized by an agile method combining strategy, design and technology and excellent people too.
+                        Our procedure is characterized by an agile method
+                        combining strategy, design and technology and excellent
+                        people too.
                       </h2>
                     </div>
                     <div className="text-rich-text w-richtext">
                       <p>
-                      <h4>21+ years of experience‍</h4>
-                      With a blend of corporate, freelance, and product-building experience, our team brings a diverse skill set and a comprehensive understanding of various industries, delivering exceptional results.
+                        <h4>21+ years of experience‍</h4>
+                        With a blend of corporate, freelance, and
+                        product-building experience, our team brings a diverse
+                        skill set and a comprehensive understanding of various
+                        industries, delivering exceptional results.
                       </p>
                     </div>
                   </div>
@@ -1897,7 +1757,7 @@ export default function HomePage() {
             </div>
           </section> */}
         </main>
-        <Footer/>
+        <Footer />
       </div>
     </>
   );
