@@ -14,7 +14,7 @@ export default function Footer() {
             >
               <div className="margin-bottom margin-small">
                 <a
-                  href="http://localhost:3000/"
+                  href="/"
                   aria-current="page"
                   className="w-inline-block w--current"
                 >
@@ -53,7 +53,7 @@ export default function Footer() {
                   <div className="nav">
                     <div className="margin-top margin-small">
                       <a
-                        href="http://localhost:3000/contact"
+                        href="/contact"
                         className="button primary large w-inline-block"
                       >
                         <div className="button-inner">
@@ -124,8 +124,8 @@ export default function Footer() {
               <div className="line show-mobile-portrait" />
               <div className="line-vertical hide-mobile-portrait" />
               <div className="line show-mobile-portrait" />
-              <a
-                href="http://localhost:3000/#page"
+              <Link
+                to="/"
                 className="footer-bottom-nav-item primary w-inline-block w--current"
               >
                 <div className="icon-1x1-xxsmall w-embed">
@@ -140,7 +140,7 @@ export default function Footer() {
                     <path d="M13 7.828V20h-2V7.828l-5.364 5.364-1.414-1.414L12 4l7.778 7.778-1.414 1.414L13 7.828z" />
                   </svg>
                 </div>
-              </a>
+              </Link>
             </div>
           </div>
           <div className="line" />

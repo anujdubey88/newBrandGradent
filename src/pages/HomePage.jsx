@@ -248,7 +248,7 @@ export default function HomePage() {
                       </div>
                     </div>
                     <a
-                      href="http://localhost:3000/services"
+                      href="/services"
                       className="button-text w-inline-block"
                     >
                       <div className="button-text-text">More Information</div>
