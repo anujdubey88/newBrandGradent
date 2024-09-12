@@ -1,72 +1,18 @@
-import React from 'react'
+import React, { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom';
 import logo from '../assets/logo/logo.png';
 
+
 const Navbar = () => {
+  const [toggle, setToggle] = useState(0);
+  const mobile = (() => {
+    setToggle(!toggle);
+  })
+  useEffect(()=>{
+
+  },[toggle])
   return (
     <header className="header">
-      {/* <section className="section-marquee-secondary">
-        <div className="line" />
-        <div
-          className="marquee-secondary-inner"
-          style={{
-            willChange: "transform",
-            transform:
-              "translate3d(-58.978%, 0px, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg, 0deg)",
-            transformStyle: "preserve-3d",
-          }}
-        >
-          <div className="marquee-secondary-text">
-            +++ Open for new projects
-          </div>
-          <div className="marquee-secondary-text">
-            +++ Open for new projects
-          </div>
-          <div className="marquee-secondary-text">
-            +++ Open for new projects
-          </div>
-          <div className="marquee-secondary-text">
-            +++ Open for new projects
-          </div>
-          <div className="marquee-secondary-text">
-            +++ Open for new projects
-          </div>
-          <div className="marquee-secondary-text">
-            +++ Open for new projects
-          </div>
-          <div className="marquee-secondary-text">
-            +++ Open for new projects
-          </div>
-          <div className="marquee-secondary-text">
-            +++ Open for new projects
-          </div>
-          <div className="marquee-secondary-text">
-            +++ Open for new projects
-          </div>
-          <div className="marquee-secondary-text">
-            +++ Open for new projects
-          </div>
-          <div className="marquee-secondary-text">
-            +++ Open for new projects
-          </div>
-          <div className="marquee-secondary-text">
-            +++ Open for new projects
-          </div>
-          <div className="marquee-secondary-text">
-            +++ Open for new projects
-          </div>
-          <div className="marquee-secondary-text">
-            +++ Open for new projects
-          </div>
-          <div className="marquee-secondary-text">
-            +++ Open for new projects
-          </div>
-          <div className="marquee-secondary-text">
-            +++ Open for new projects
-          </div>
-        </div>
-        <div className="line" />
-      </section> */}
       <div className="navbar-wrapper">
         <div className="navbar">
           <header className="navbar-inner">
@@ -130,7 +76,7 @@ const Navbar = () => {
                     />
                   </div>
                 </Link>
-                <Link to="about"
+                <Link to="/about"
                   className="navbar-menu-item-link w-inline-block"
                 >
                   <div className="navbar-menu-item-inner">
@@ -141,18 +87,7 @@ const Navbar = () => {
                     />
                   </div>
                 </Link>
-                {/* <a
-                  href="http://localhost:3000/shop"
-                  className="navbar-menu-item-link w-inline-block"
-                >
-                  <div className="navbar-menu-item-inner">
-                    <div>Shop</div>
-                    <div
-                      className="navbar-menut-item-line"
-                      style={{ width: "0%", height: 1 }}
-                    />
-                  </div>
-                </a> */}
+                
               </nav>
               <div className="line-vertical hide-tablet" />
               <div
@@ -489,6 +424,7 @@ quickCheckoutEnabled
                 id="w-node-_9f610c21-b7d9-9af4-fb08-b3c3860d4005-35c6660f"
                 data-w-id="9f610c21-b7d9-9af4-fb08-b3c3860d4005"
                 className="mobile-menu-toggle"
+                onClick={mobile}
               >
                 <div
                   className="mobile-menu-toggle-line _01"
@@ -511,6 +447,9 @@ quickCheckoutEnabled
                   }}
                 />
               </div>
+
+
+
               <div className="line-vertical hide-mobile-portrait" />
               <div
                 id="w-node-_558c007e-88d6-0408-80a8-fe1f6bbe968b-35c6660f"
@@ -530,52 +469,45 @@ quickCheckoutEnabled
       </div>
       <div
         className="mobile-menu"
+        onClick={mobile}
         style={{
-          display: "none",
-          opacity: 0,
-          transform:
-            "translate3d(0px, 10px, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg, 0deg)",
-          transformStyle: "preserve-3d",
+          display: toggle ? 'block' : 'none',
+          opacity: toggle ? 1 : 0,
+          transform: toggle ? 'translate3d(0px, 0px, 0px)' : 'translate3d(0px, -100%, 0px)',
         }}
       >
         <div className="mobile-menu-wrapper">
           <div className="mobile-menu-nav">
-            <a
-              href="http://localhost:3000/projects"
+            <Link
+              to="/"
               className="mobile-menu-nav-link w-inline-block"
             >
-              <div className="mobile-menu-nav-text">Projects</div>
-            </a>
+              <div className="mobile-menu-nav-text">Home</div>
+            </Link>
             <div className="line" />
-            <a
-              href="http://localhost:3000/services"
+            <Link
+              to="/portfolio"
+              className="mobile-menu-nav-link w-inline-block"
+            >
+              <div className="mobile-menu-nav-text">Portfolio</div>
+            </Link>
+            <div className="line" />
+            <Link
+              to="/services"
               className="mobile-menu-nav-link w-inline-block"
             >
               <div className="mobile-menu-nav-text">Services</div>
-            </a>
+            </Link>
             <div className="line" />
-            <a
-              href="http://localhost:3000/about"
+            <Link
+              to="/about"
               className="mobile-menu-nav-link w-inline-block"
             >
               <div className="mobile-menu-nav-text">About</div>
-            </a>
+            </Link>
             <div className="line" />
-            <a
-              href="http://localhost:3000/shop"
-              className="mobile-menu-nav-link w-inline-block"
-            >
-              <div className="mobile-menu-nav-text">Shop</div>
-            </a>
-            <div className="line" />
-            <a
-              href="http://localhost:3000/contact"
-              className="mobile-menu-nav-link w-inline-block"
-            >
-              <div className="mobile-menu-nav-text">Contact</div>
-            </a>
-            <a
-              href="http://localhost:3000/contact"
+            <Link
+              to="/contact"
               className="button primary w-inline-block"
             >
               <div className="button-inner">
@@ -600,7 +532,7 @@ quickCheckoutEnabled
                   Let's Talk
                 </div>
               </div>
-            </a>
+            </Link>
           </div>
         </div>
       </div>

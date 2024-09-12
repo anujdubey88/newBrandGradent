@@ -3,6 +3,8 @@ html {
     -webkit-text-size-adjust: 100%;
     font-family: sans-serif;
   }
+
+  
   
   body {
     margin: 0;
@@ -155,7 +157,15 @@ html {
     margin: 0 2px;
     padding: .35em .625em .75em;
   }
+  .services-services-item-content-wrapper {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-in-out;
+  }
   
+  .services-services-item-content-wrapper.active {
+    max-height: 100vh;
+  }
   legend {
     border: 0;
     padding: 0;
