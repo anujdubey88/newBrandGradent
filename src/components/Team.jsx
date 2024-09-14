@@ -57,8 +57,7 @@ export default function Team() {
           <div className="social-grid-left">
             <a
               id="w-node-_4043d67a-c9ca-c0a5-1411-39e39ca41924-f3e98926"
-              href="https://www.instagram.com/creativeartist/"
-              target="_blank"
+              href="/about/rahul"
               className="social-item w-inline-block"
             >
               <div className="padding-large">
@@ -85,7 +84,7 @@ export default function Team() {
               </div>
               <div className="line" />
               <div className="social-item-bottom">
-                <div className="text-meta">VISIT&nbsp;INSTAGRAM</div>
+                <div className="text-meta">VIEW&nbsp;PROFILE</div>
                 <div className="icon-1x1-xxsmall w-embed">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
@@ -107,8 +106,7 @@ export default function Team() {
             />
             <a
               id="w-node-f9ac6c4e-111f-3216-8928-7e8537139a4b-f3e98926"
-              href="https://www.instagram.com/thelogoartist/"
-              target="_blank"
+              href="/about/astha"
               className="social-item w-inline-block"
             >
               <div className="padding-large">
@@ -125,7 +123,7 @@ export default function Team() {
                     <div className="margin-bottom margin-xsmall">
                       <h3 className="heading-h4 text-uppercase">Astha Agrawal</h3>
                       <div className="text-size-small text-color-muted">
-                      Co-Founder | Software Developer
+                      Communication Designer | Co-Founder
                       </div>
                     </div>
                   </div>
@@ -133,7 +131,7 @@ export default function Team() {
               </div>
               <div className="line" />
               <div className="social-item-bottom">
-                <div className="text-meta">Visit Instagram</div>
+                <div className="text-meta">VIEW&nbsp;PROFILE</div>
                 <div className="icon-1x1-xxsmall w-embed">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
@@ -160,8 +158,7 @@ export default function Team() {
           <div className="social-grid-right">
             <a
               id="w-node-b20ae980-67ff-e5a2-c212-e01e472fe143-f3e98926"
-              href="https://www.instagram.com/shixshit/"
-              target="_blank"
+              href="/about/jeremy"
               className="social-item w-inline-block"
             >
               <div className="padding-large">
@@ -187,7 +184,7 @@ export default function Team() {
               </div>
               <div className="line" />
               <div className="social-item-bottom">
-                <div className="text-meta">VISIT&nbsp;INSTAGRAM</div>
+                <div className="text-meta">VIEW&nbsp;PROFILE</div>
                 <div className="icon-1x1-xxsmall w-embed">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
@@ -209,8 +206,7 @@ export default function Team() {
             />
             <a
               id="w-node-b20ae980-67ff-e5a2-c212-e01e472fe153-f3e98926"
-              href="https://dribbble.com/thebrandmarks"
-              target="_blank"
+              href="/about/ankit"
               className="social-item w-inline-block"
             >
               <div className="padding-large">
@@ -235,7 +231,7 @@ export default function Team() {
               </div>
               <div className="line" />
               <div className="social-item-bottom">
-                <div className="text-meta">Visit Dribbble</div>
+                <div className="text-meta">VIEW&nbsp;PROFILE</div>
                 <div className="icon-1x1-xxsmall w-embed">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"

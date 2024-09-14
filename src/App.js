@@ -12,6 +12,10 @@ import Brand from "./components/portfoliiosubpages/Brand"
 import Webdesign from "./components/portfoliiosubpages/Webdesign"
 import Webdev from "./components/portfoliiosubpages/Webdev"
 import Footer from "./components/Footer";
+import Astha from "./components/team/Astha";
+import Rahul from "./components/team/Rahul";
+import Jeremy from "./components/team/Jeremy";
+import Ankit from "./components/team/Ankit";
 
 
 function App() {
@@ -30,7 +34,10 @@ function App() {
         <Route path="/banner" element= {<Banners/>}></Route>
         <Route path="/webdesign" element= {<Webdesign/>}></Route>
         <Route path="/webdev" element= {<Webdev/>}></Route>
-
+        <Route path="/about/astha" element={<Astha/>}></Route>
+        <Route path="/about/rahul" element={<Rahul/>}></Route>
+        <Route path="/about/jeremy" element={<Jeremy/>}></Route>
+        <Route path="/about/ankit" element={<Ankit/>}></Route>
       </Routes>
       <Footer/>
     
