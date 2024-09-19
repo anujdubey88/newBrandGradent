@@ -1,5 +1,5 @@
 import React from 'react'
-import Team from '../components/Team'
+import Team from '../components/common/Team.jsx'
 
 export default function Contact() {
   

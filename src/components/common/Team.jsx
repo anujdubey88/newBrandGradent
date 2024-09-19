@@ -1,8 +1,8 @@
 import React, { useEffect, useState }  from 'react'
-import Rahul from '../assets/team/rahul.webp'
-import Astha from '../assets/team/Astha.webp'
-import Jeremy from '../assets/team/jeremy.webp'
-import Ankit from '../assets/team/Ankit.webp'
+import Rahul from '../../assets/team/rahul.webp'
+import Astha from '../../assets/team/Astha.webp'
+import Jeremy from '../../assets/team/jeremy.webp'
+import Ankit from '../../assets/team/Ankit.webp'
 
 export default function Team() {
     const [scrollPosition, setScrollPosition] = useState(0);

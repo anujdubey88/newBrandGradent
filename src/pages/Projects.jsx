@@ -7,7 +7,7 @@ import webDesign from "./../assets/portfolio/web.webp";
 import banners from "./../assets/portfolio/flat-500.jpg";
 import { useState } from "react";
 import { Link } from "react-router-dom";
-
+import './homepage.css'
 
 export default function Projects() {
   const [selectedCategory, setSelectedCategory] = useState("brandDesign");
@@ -124,14 +124,14 @@ export default function Projects() {
             </div>
             <div className="line" />
           </section>
-          <section className="section-projects-work">
+          <section className="section-projects-work ">
             <div
               id="w-node-_59236c15-aec4-1e9e-9bb6-aa003109f2e3-bb8fc514"
               className="w-dyn-list"
             >
               {selectedCategory === "brandDesign" && (
-                <>
-                  <div role="list" className="projects-work-grid w-dyn-items">
+                <div className="relativework">
+                  <div role="list" className="projects-work-grid w-dyn-items ">
                     {/* <Tooltip
                       title="Olde-Stories"
                       placement="top"
@@ -170,6 +170,9 @@ export default function Projects() {
                             transformStyle: "preserve-3d",
                           }}
                         />
+                        <div className="overlay">
+                          <button className="view-button">View</button>
+                        </div>
                         </Link>
                       </div>
                     {/* </Tooltip> */}
@@ -210,6 +213,9 @@ export default function Projects() {
                             transformStyle: "preserve-3d",
                           }}
                         />
+                        <div className="overlay">
+                          <button className="view-button">View</button>
+                        </div>
                         </Link>
                       {/* </Tooltip> */}
                     </div>
@@ -250,6 +256,9 @@ export default function Projects() {
                             transformStyle: "preserve-3d",
                           }}
                         />
+                        <div className="overlay">
+                          <button className="view-button">View</button>
+                        </div>
                         </Link>
                       {/* </Tooltip> */}
                     </div>
@@ -290,11 +299,14 @@ export default function Projects() {
                             transformStyle: "preserve-3d",
                           }}
                         />
+                        <div className="overlay">
+                          <button className="view-button">View</button>
+                        </div>
                         </Link>
                       {/* </Tooltip> */}
                     </div>
                   </div>
-                </>
+                </div>
               )}
               {selectedCategory === "web" && (
                 <>
@@ -316,6 +328,9 @@ export default function Projects() {
                           transformStyle: "preserve-3d",
                         }}
                       />
+                      <div className="overlay">
+                          <button className="view-button">View</button>
+                        </div>
                       </Link>
                     </div>
                     <div
@@ -335,6 +350,9 @@ export default function Projects() {
                           transformStyle: "preserve-3d",
                         }}
                       />
+                      <div className="overlay">
+                          <button className="view-button">View</button>
+                        </div>
                       </Link>
                     </div>
                   </div>

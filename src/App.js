@@ -1,5 +1,5 @@
 import { Route, Routes } from "react-router-dom";
-import Navbar from "./components/Navbar";
+import Navbar from "./components/common/Navbar";
 import HomePage from "./pages/HomePage";
 import Projects from "./pages/Projects";
 import About from "./pages/About";
@@ -11,7 +11,7 @@ import Banners from "./components/portfoliiosubpages/Banners"
 import Brand from "./components/portfoliiosubpages/Brand"
 import Webdesign from "./components/portfoliiosubpages/Webdesign"
 import Webdev from "./components/portfoliiosubpages/Webdev"
-import Footer from "./components/Footer";
+import Footer from "./components/common/Footer";
 import Astha from "./components/team/Astha";
 import Rahul from "./components/team/Rahul";
 import Jeremy from "./components/team/Jeremy";

@@ -1,12 +1,12 @@
 
 import React, { useEffect, useState } from 'react';
-import logo1 from '../assets/logo/badminton.webp';
-import logo2 from '../assets/logo/bindi.webp';
-import logo3 from '../assets/logo/eduaarya.webp';
-import logo4 from '../assets/logo/msa.webp';
-import logo5 from '../assets/logo/tilak.webp';
-import logo6 from '../assets/logo/zambara.webp';
-import logo7 from '../assets/logo/a.webp';
+import logo1 from '../../assets/logo/badminton.webp';
+import logo2 from '../../assets/logo/bindi.webp';
+import logo3 from '../../assets/logo/eduaarya.webp';
+import logo4 from '../../assets/logo/msa.webp';
+import logo5 from '../../assets/logo/tilak.webp';
+import logo6 from '../../assets/logo/zambara.webp';
+import logo7 from '../../assets/logo/a.webp';
 
 const LogoSlider = () => {
   const [slider, setSlider] = useState(0);
@@ -24,7 +24,7 @@ const LogoSlider = () => {
       <div className="home-clients-grid">
         <div className="padding-horizontal padding-xlarge">
           <div className="padding-vertical padding-large">
-            <h2 className="text-meta">Brands I’ve worked with</h2>
+            <h2 className="text-meta">Brands We’ve worked with</h2>
           </div>
         </div>
         <div className="line show-tablet" />
