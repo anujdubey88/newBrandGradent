@@ -1,0 +1,15 @@
+/* TEAM */
+Brand Gradient Team
+Site: https://brandgradient.com/
+Contact: info [at] brandgradient.com
+
+/* SITE */
+Last update: 2025/08/24
+Language: English
+Doctype: HTML5
+IDE: Visual Studio Code
+
+/* DESCRIPTION */
+Brand Gradient - Professional Branding & Design Services
+We create beautiful logos, brand identities, websites & digital solutions
+Transform your brand with 21+ years of creative excellence

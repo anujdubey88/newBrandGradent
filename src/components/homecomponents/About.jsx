@@ -1,6 +1,12 @@
 import React from 'react'
+import { useHomepageContent } from '../../context/ContentContext'
 
 export default function About() {
+  const homepageContent = useHomepageContent();
+  
+  // Add fallback values to prevent undefined errors
+  const safeContent = homepageContent || {};
+
   return (
     <section className="section-home-about">
             <div className="line" />
@@ -16,18 +22,13 @@ export default function About() {
                   <div className="margin-bottom margin-medium">
                     <div className="max-width-medium">
                       <h2 className="">
-                        Our procedure is characterized by an agile method
-                        combining strategy, design and technology and excellent
-                        people too.
+                        {safeContent.aboutTitle || 'Our procedure is characterized by an agile method combining strategy, design and technology and excellent people too.'}
                       </h2>
                     </div>
                     <div className="text-rich-text w-richtext">
                       <p>
-                        <h4>21+ years of experience‍</h4>
-                        With a blend of corporate, freelance, and
-                        product-building experience, our team brings a diverse
-                        skill set and a comprehensive understanding of various
-                        industries, delivering exceptional results.
+                        <h4>{safeContent.aboutSubtitle || '21+ years of experience‍'}</h4>
+                        {safeContent.aboutDescription || 'At Brand Gradient, we are passionate about creating beautiful and dynamic brands with purpose. We believe branding doesn\'t end at a logo – we offer comprehensive brand identity services that build customer loyalty and drive business growth. With a blend of corporate, freelance, and product-building experience, our team brings a diverse skill set and a comprehensive understanding of various industries. We specialize in branding & advertising, social media marketing, commercial photography, web development, and application development – delivering exceptional results without shortcuts or templates.'}
                       </p>
                     </div>
                   </div>

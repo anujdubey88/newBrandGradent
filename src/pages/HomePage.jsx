@@ -7,10 +7,14 @@ import Service from "../components/homecomponents/Service";
 import Process from "../components/homecomponents/Process";
 import Work from "../components/homecomponents/Work";
 import About from "../components/homecomponents/About";
+import { useHomepageContent } from "../context/ContentContext";
 
 export default function HomePage() {
   const [scrollPosition, setScrollPosition] = useState(0);
   // const [slider, setSlider] = useState(0);
+
+  // Get dynamic content from ContentContext
+  const homepageContent = useHomepageContent();
 
   const handleScroll = () => {
     const position = window.scrollY;
@@ -163,14 +167,13 @@ export default function HomePage() {
                     <div className="margin-bottom margin-small">
                       <div className="max-width-xlarge">
                         <h1 className="heading-large">
-                          Give Your BRAND The Due Attention.
+                          {homepageContent.heroTitle}
                         </h1>
                       </div>
                     </div>
                     <div className="max-width-large">
                       <div className="text-size-large">
-                        We specialise in crafting unique logos, brand
-                        identities, packaging &amp; motion design...
+                        {homepageContent.heroDescription}
                       </div>
                     </div>
                   </div>

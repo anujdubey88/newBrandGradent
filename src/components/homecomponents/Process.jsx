@@ -1,7 +1,13 @@
 import React from 'react'
 import process from "../../assets/logo/BG.svg";
+import { useProcessContent } from '../../context/ContentContext';
 
 export default function Process() {
+  const processContent = useProcessContent();
+  
+  // Add fallback values to prevent undefined errors
+  const safeContent = processContent || {};
+  const steps = safeContent.steps || {};
   return (
     <section className="section-home-process">
             <div className="home-process-grid">
@@ -48,14 +54,14 @@ export default function Process() {
                       <div className="margin-bottom margin-small">
                         <div className="max-width-medium">
                           <h2 className="heading-medium">
-                            Process we Follow
+                            {safeContent.title || 'Process we Follow'}
                             <br />
                           </h2>
                         </div>
                       </div>
                       <div className="max-width-medium">
                         <div className="text-size-large">
-                          Your new design in just four steps.
+                          {safeContent.subtitle || 'Your new design in just four steps.'}
                         </div>
                       </div>
                     </div>
@@ -65,7 +71,7 @@ export default function Process() {
                   <div className="home-process-item">
                     <div className="line" />
                     <div className="home-process-item-top">
-                      <div className="text-meta">Market Research</div>
+                      <div className="text-meta">{steps.step1?.subtitle || 'Market Research'}</div>
                       <div className="icon-1x1-xxsmall w-embed">
                         <svg
                           xmlns="http://www.w3.org/2000/svg"
@@ -88,19 +94,23 @@ export default function Process() {
                         id="w-node-ea06c0a2-bd56-5acd-fcb3-df0b5bdb3b43-bb8fc4f0"
                         className="heading-h3"
                       >
-                        01
+                        {steps.step1?.number || '01'}
                       </div>
                       <div id="w-node-ef5b6f1c-317d-1f06-390d-4e0bbd55ef1b-bb8fc4f0">
                         <div className="margin-bottom margin-xsmall">
                           <h3 className="heading-h4 text-uppercase">
-                            Start with the Market Research
+                            {steps.step1?.title || 'Start with the Market Research'}
                           </h3>
                         </div>
                         <div className="text-rich-text w-richtext">
                           <ul>
-                            <li><span>Execution</span></li>
-                            <li><span>Feedback & Iteration</span></li>
-                            <li><span>Final Product</span></li>
+                            {steps.step1?.features?.map((feature, index) => (
+                              <li key={index}><span>{feature}</span></li>
+                            )) || [
+                              <li key="1"><span>Execution</span></li>,
+                              <li key="2"><span>Feedback & Iteration</span></li>,
+                              <li key="3"><span>Final Product</span></li>
+                            ]}
                           </ul>
                         </div>
                       </div>
@@ -109,7 +119,7 @@ export default function Process() {
                   <div className="home-process-item _02">
                     <div className="line" />
                     <div className="home-process-item-top">
-                      <div className="text-meta">User Research</div>
+                      <div className="text-meta">{steps.step2?.subtitle || 'User Research'}</div>
                       <div className="icon-1x1-xxsmall w-embed">
                         <svg
                           xmlns="http://www.w3.org/2000/svg"
@@ -132,20 +142,24 @@ export default function Process() {
                         id="w-node-_37584c4c-c366-0f6f-9783-dfd346b9c14e-bb8fc4f0"
                         className="heading-h3"
                       >
-                        02
+                        {steps.step2?.number || '02'}
                       </div>
                       <div id="w-node-ef5b6f1c-317d-1f06-390d-4e0bbd55ef33-bb8fc4f0">
                         <div className="margin-bottom margin-xsmall">
                           <h3 className="heading-h4 text-uppercase">
-                            User Research
+                            {steps.step2?.title || 'User Research'}
                           </h3>
                         </div>
                         <div className="text-rich-text w-richtext">
                           <ul>
-                            <li><span>Customer Demographics</span></li>
-                            <li><span>Consumer Behavior</span></li>
-                            <li><span>Competitor Analysis</span></li>
-                            <li><span>Market Trends and Opportunities</span></li>
+                            {steps.step2?.features?.map((feature, index) => (
+                              <li key={index}><span>{feature}</span></li>
+                            )) || [
+                              <li key="1"><span>Customer Demographics</span></li>,
+                              <li key="2"><span>Consumer Behavior</span></li>,
+                              <li key="3"><span>Competitor Analysis</span></li>,
+                              <li key="4"><span>Market Trends and Opportunities</span></li>
+                            ]}
                           </ul>
                         </div>
                       </div>
@@ -154,7 +168,7 @@ export default function Process() {
                   <div className="home-process-item _03">
                     <div className="line" />
                     <div className="home-process-item-top">
-                      <div className="text-meta">Prototyping</div>
+                      <div className="text-meta">{steps.step3?.subtitle || 'Prototyping'}</div>
                       <div className="icon-1x1-xxsmall w-embed">
                         <svg
                           xmlns="http://www.w3.org/2000/svg"
@@ -177,19 +191,23 @@ export default function Process() {
                         id="w-node-b224e44a-4b40-e4da-7d25-1ed291dc5fed-bb8fc4f0"
                         className="heading-h3"
                       >
-                        03
+                        {steps.step3?.number || '03'}
                       </div>
                       <div id="w-node-ef5b6f1c-317d-1f06-390d-4e0bbd55ef4b-bb8fc4f0">
                         <div className="margin-bottom margin-xsmall">
                           <h3 className="heading-h4 text-uppercase">
-                            Prototyping
+                            {steps.step3?.title || 'Prototyping'}
                           </h3>
                         </div>
                         <div className="text-rich-text w-richtext">
                           <ul>
-                            <li><span>Research of target audience</span></li>
-                            <li><span>Testing Brand Perception </span></li>
-                            <li><span>Building Strategy</span></li>
+                            {steps.step3?.features?.map((feature, index) => (
+                              <li key={index}><span>{feature}</span></li>
+                            )) || [
+                              <li key="1"><span>Research of target audience</span></li>,
+                              <li key="2"><span>Testing Brand Perception</span></li>,
+                              <li key="3"><span>Building Strategy</span></li>
+                            ]}
                           </ul>
                         </div>
                       </div>
@@ -198,7 +216,7 @@ export default function Process() {
                   <div className="home-process-item _04">
                     <div className="line" />
                     <div className="home-process-item-top">
-                      <div className="text-meta">Ready to Design</div>
+                      <div className="text-meta">{steps.step4?.subtitle || 'Ready to Design'}</div>
                       <div className="icon-1x1-xxsmall w-embed">
                         <svg
                           xmlns="http://www.w3.org/2000/svg"
@@ -221,19 +239,23 @@ export default function Process() {
                         id="w-node-d38a14fb-9dc7-91c8-c21e-d31a5108ba21-bb8fc4f0"
                         className="heading-h3"
                       >
-                        04
+                        {steps.step4?.number || '04'}
                       </div>
                       <div id="w-node-ef5b6f1c-317d-1f06-390d-4e0bbd55ef63-bb8fc4f0">
                         <div className="margin-bottom margin-xsmall">
                           <h3 className="heading-h4 text-uppercase">
-                            Ready to Design
+                            {steps.step4?.title || 'Ready to Design'}
                           </h3>
                         </div>
                         <div className="text-rich-text w-richtext">
                           <ul>
-                            <li><span>Concept Validation</span></li>
-                            <li><span>Iterative Design</span></li>
-                            <li><span>User Experience</span></li>
+                            {steps.step4?.features?.map((feature, index) => (
+                              <li key={index}><span>{feature}</span></li>
+                            )) || [
+                              <li key="1"><span>Concept Validation</span></li>,
+                              <li key="2"><span>Iterative Design</span></li>,
+                              <li key="3"><span>User Experience</span></li>
+                            ]}
                           </ul>
                         </div>
                       </div>
@@ -242,7 +264,7 @@ export default function Process() {
                 </div>
                 <div className="home-process-button">
                   <a
-                    href="/contact"
+                    href={safeContent.ctaLink || "/contact"}
                     className="button primary large w-inline-block"
                   >
                     <div className="button-inner">
@@ -254,7 +276,7 @@ export default function Process() {
                           transformStyle: "preserve-3d",
                         }}
                       >
-                        Get in touch
+                        {safeContent.ctaText || 'Get in touch'}
                       </div>
                       <div
                         className="button-inner-text-hover"
@@ -264,7 +286,7 @@ export default function Process() {
                           transformStyle: "preserve-3d",
                         }}
                       >
-                        Get in touch
+                        {safeContent.ctaText || 'Get in touch'}
                       </div>
                     </div>
                   </a>

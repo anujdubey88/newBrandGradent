@@ -3,8 +3,23 @@ import img1 from "../../assets/portfolio/Olde-stories-1.jpg";
 import img2 from "../../assets/portfolio/Brand-shoot.jpg";
 import img3 from "../../assets/portfolio/jewellery.webp";
 import img4 from "../../assets/portfolio/web.webp";
+import { useProjectsContent } from '../../context/ContentContext';
 
 export default function Work() {
+  const projectsContent = useProjectsContent();
+  
+  // Add fallback values to prevent undefined errors
+  const safeContent = projectsContent || {};
+  const categories = safeContent.categories || {};
+  
+  // Map categories to images (maintain existing image assignments)
+  const imageMap = {
+    horizon: img4,
+    esteeDesign: img2,
+    catherineDeMeur: img3,
+    monarch: img1,
+  };
+
   return (
     <section className="section-home-work">
             <div className="line" />
@@ -18,13 +33,13 @@ export default function Work() {
                     <div role="listitem" className="w-dyn-item">
                       <a
                         data-w-id="1402785e-5c27-0201-535d-7bd2a75a5166"
-                        href="/webdev"
+                        href={categories.horizon?.link || "/webdev"}
                         className="home-work-image-left-top w-inline-block"
                       >
                         <img
                           loading="lazy"
-                          alt="Horizon"
-                          src={img4}
+                          alt={categories.horizon?.title || "Horizon"}
+                          src={imageMap.horizon}
                           sizes="(max-width: 767px) 100vw, 50vw"
                           // srcSet="https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65b0474d4f9ee6d4ffdf9b03_A%20copy-p-500.jpg 500w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65b0474d4f9ee6d4ffdf9b03_A%20copy-p-800.jpg 800w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65b0474d4f9ee6d4ffdf9b03_A%20copy-p-1080.jpg 1080w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65b0474d4f9ee6d4ffdf9b03_A%20copy-p-1600.jpg 1600w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65b0474d4f9ee6d4ffdf9b03_A%20copy.jpg 1799w"
                           className="image-cover-link"
@@ -77,13 +92,13 @@ export default function Work() {
                       <div role="list" className="w-dyn-items">
                         <div role="listitem" className="w-dyn-item">
                           <a
-                            href="/brand"
+                            href={categories.esteeDesign?.link || "/brand"}
                             className="home-work-image-left-bottom w-inline-block"
                           >
                             <img
                               loading="lazy"
-                              alt="Estee Design"
-                              src={img2}
+                              alt={categories.esteeDesign?.title || "Estee Design"}
+                              src={imageMap.esteeDesign}
                               sizes="(max-width: 479px) 100vw, (max-width: 767px) 50vw, 25vw"
                               // srcSet="https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65b063704237db77d13cd92f_Untitled-2_01-p-500.jpg 500w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65b063704237db77d13cd92f_Untitled-2_01-p-800.jpg 800w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65b063704237db77d13cd92f_Untitled-2_01-p-1080.jpg 1080w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65b063704237db77d13cd92f_Untitled-2_01.jpg 1600w"
                               className="image-cover-link"
@@ -106,7 +121,7 @@ export default function Work() {
                             >
                               <div className="line" />
                               <div className="project-preview-content-grid">
-                                <div className="text-meta">Estee Design</div>
+                                <div className="text-meta">{categories.esteeDesign?.title || "Estee Design"}</div>
                                 <div className="icon-1x1-xxsmall w-embed">
                                   <svg
                                     xmlns="http://www.w3.org/2000/svg"
@@ -134,13 +149,13 @@ export default function Work() {
                       <div role="list" className="w-dyn-items">
                         <div role="listitem" className="w-dyn-item">
                           <a
-                            href="/jewellery"
+                            href={categories.catherineDeMeur?.link || "/jewellery"}
                             className="home-work-image-left-bottom w-inline-block"
                           >
                             <img
                               loading="lazy"
-                              alt="Catherine De Meur"
-                              src={img3}
+                              alt={categories.catherineDeMeur?.title || "Catherine De Meur"}
+                              src={imageMap.catherineDeMeur}
                               sizes="(max-width: 479px) 100vw, (max-width: 767px) 50vw, 25vw"
                               // srcSet="https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65af9fb0d290774261e400f3_AA-p-500.jpg 500w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65af9fb0d290774261e400f3_AA-p-800.jpg 800w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65af9fb0d290774261e400f3_AA-p-1080.jpg 1080w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65af9fb0d290774261e400f3_AA.jpg 1400w"
                               className="image-cover-link"
@@ -164,7 +179,7 @@ export default function Work() {
                               <div className="line" />
                               <div className="project-preview-content-grid">
                                 <div className="text-meta">
-                                  Catherine De Meur
+                                  {categories.catherineDeMeur?.title || "Catherine De Meur"}
                                 </div>
                                 <div className="icon-1x1-xxsmall w-embed">
                                   <svg
@@ -197,13 +212,13 @@ export default function Work() {
                   <div role="listitem" className="w-dyn-item">
                     <a
                       data-w-id="15b23b49-a66a-8694-ae7b-ea847d74047d"
-                      href="/oldStories"
+                      href={categories.monarch?.link || "/oldStories"}
                       className="home-work-image-right w-inline-block"
                     >
                       <img
                         loading="lazy"
-                        alt="Monarch"
-                        src={img1}
+                        alt={categories.monarch?.title || "Monarch"}
+                        src={imageMap.monarch}
                         sizes="(max-width: 767px) 100vw, 50vw"
                         // srcSet="https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65af6a3abc1384117ad7e302_A-p-500.jpg 500w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65af6a3abc1384117ad7e302_A-p-800.jpg 800w, https://cdn.prod.website-files.com/6567e8442f8754395539c6ba/65af6a3abc1384117ad7e302_A.jpg 1051w"
                         className="image-cover-link"
@@ -227,7 +242,7 @@ export default function Work() {
                       >
                         <div className="line" />
                         <div className="project-preview-content-grid">
-                          <div className="text-meta">Monarch</div>
+                          <div className="text-meta">{categories.monarch?.title || "Monarch"}</div>
                           <div className="icon-1x1-xxsmall w-embed">
                             <svg
                               xmlns="http://www.w3.org/2000/svg"

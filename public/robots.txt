@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /static/
+
+# Sitemap location
+Sitemap: https://brandgradient.com/sitemap.xml
+
+# Crawl delay
+Crawl-delay: 1
+
+# Additional sitemap for better indexing
+Sitemap: https://brandgradient.com/robots.txt

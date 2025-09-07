@@ -169,6 +169,52 @@ export default function Contact() {
           </div>
         </div>
       </section>
+      <section className="section-contact-info">
+        <div className="line" />
+        <div className="container-large">
+          <div className="padding-vertical padding-xxlarge">
+            <div className="contact-info-grid">
+              <div className="contact-info-item">
+                <div className="margin-bottom margin-small">
+                  <div className="text-meta">Address</div>
+                </div>
+                <div className="text-size-large">
+                  PRAJNA PURAM, KCG CAMPUS, OPP. PRL, NAVRANGPURA, AHMEDABAD, GUJARAT – 380015
+                </div>
+              </div>
+              <div className="contact-info-item">
+                <div className="margin-bottom margin-small">
+                  <div className="text-meta">Get in touch</div>
+                </div>
+                <div className="text-size-large">
+                  <a href="/contact" className="button primary large w-inline-block" style={{ textDecoration: 'none', display: 'inline-block', marginTop: '1rem' }}>
+                    <div className="button-inner">
+                      <div className="button-inner-text">START PROJECT</div>
+                    </div>
+                  </a>
+                </div>
+              </div>
+              <div className="contact-info-item">
+                <div className="margin-bottom margin-small">
+                  <div className="text-meta">Follow us</div>
+                </div>
+                <div className="social-links">
+                  <a href="https://www.instagram.com/brandgradientofficial" target="_blank" rel="noopener noreferrer" className="text-size-large" style={{ marginRight: '2rem' }}>
+                    INSTAGRAM
+                  </a>
+                  <a href="https://www.linkedin.com/company/brandgradient/" target="_blank" rel="noopener noreferrer" className="text-size-large" style={{ marginRight: '2rem' }}>
+                    LINKEDIN
+                  </a>
+                  <a href="https://www.behance.net/TheDesignifyTeam" target="_blank" rel="noopener noreferrer" className="text-size-large">
+                    FACEBOOK
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="line" />
+      </section>
       <Team/>
     </main>
   </div>
